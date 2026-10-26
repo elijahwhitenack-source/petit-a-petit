@@ -11,7 +11,10 @@ const BASE = '/petit-a-petit/';
 export default defineConfig({
   base: BASE,
   plugins: [
-    contentPipeline(fileURLToPath(new URL('./CONTENT_REVIEW.md', import.meta.url))),
+    contentPipeline(
+      fileURLToPath(new URL('./CONTENT_REVIEW.md', import.meta.url)),
+      fileURLToPath(new URL('./public/audio', import.meta.url)),
+    ),
     react(),
     VitePWA({
       registerType: 'prompt',

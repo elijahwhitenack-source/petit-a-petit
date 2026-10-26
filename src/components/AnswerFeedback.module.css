@@ -1,0 +1,69 @@
+.box {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px 16px;
+  border-radius: var(--r-button);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  animation: in var(--t-med) var(--ease);
+}
+
+.right {
+  border-color: var(--chip-border);
+  background: var(--surface-warm);
+}
+
+.wrong {
+  border-style: dashed;
+  border-color: var(--chip-border);
+}
+
+.title {
+  font-weight: 600;
+}
+
+.sub {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.sub b {
+  color: var(--ink);
+}
+
+.diff {
+  margin-top: 6px;
+  font-size: 18px;
+  letter-spacing: 0.02em;
+}
+
+.diff ins {
+  text-decoration: underline 2px;
+  text-underline-offset: 3px;
+  color: var(--gilt-text);
+  font-weight: 600;
+}
+
+.diff del {
+  color: var(--muted);
+}
+
+.override {
+  margin-top: 6px;
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--gilt-text);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@keyframes in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}

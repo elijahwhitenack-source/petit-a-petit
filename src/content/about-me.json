@@ -1,0 +1,42 @@
+[
+  {
+    "topic": "home",
+    "questionFr": "Vous habitez où ?",
+    "questionEn": "Where do you live?",
+    "starterFr": "J'habite à …",
+    "starterEn": "I live in …",
+    "verified": false
+  },
+  {
+    "topic": "work",
+    "questionFr": "Qu'est-ce que vous faites dans la vie ?",
+    "questionEn": "What do you do for a living?",
+    "starterFr": "Je suis …",
+    "starterEn": "I'm a … (no « un » or « une » before a job)",
+    "verified": false
+  },
+  {
+    "topic": "pets",
+    "questionFr": "Vous avez des animaux ?",
+    "questionEn": "Do you have any pets?",
+    "starterFr": "J'ai un chat. J'ai un chien.",
+    "starterEn": "I have a cat. I have a dog.",
+    "verified": false
+  },
+  {
+    "topic": "hobbies",
+    "questionFr": "Qu'est-ce que vous aimez faire ?",
+    "questionEn": "What do you like to do?",
+    "starterFr": "J'aime …",
+    "starterEn": "I like …",
+    "verified": false
+  },
+  {
+    "topic": "food",
+    "questionFr": "Qu'est-ce que vous aimez manger ?",
+    "questionEn": "What do you like to eat?",
+    "starterFr": "J'adore …",
+    "starterEn": "I love …",
+    "verified": false
+  }
+]

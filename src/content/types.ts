@@ -187,6 +187,16 @@ export interface Onboarding {
   roleplay: CafeScript;
 }
 
+/** Phase 4 "about me" speaking prompts (spec §13, §15); v1 uses them as speaking moments. */
+export interface AboutMePrompt {
+  topic: string;
+  questionFr: string;
+  questionEn: string;
+  starterFr: string;
+  starterEn: string;
+  verified: boolean;
+}
+
 export interface UiVocabEntry {
   key: string;
   en: string;
@@ -208,5 +218,6 @@ export interface ContentBundle {
   canDo: CanDoStatement[];
   listeningTest: ListeningTestContent;
   onboarding: Onboarding;
+  aboutMe: AboutMePrompt[];
   uiVocabulary: UiVocabEntry[];
 }

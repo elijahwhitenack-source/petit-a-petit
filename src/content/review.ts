@@ -157,6 +157,14 @@ export function buildReview(c: ContentBundle): string {
   );
   push();
 
+  push(`## ${SOURCE_FILES.aboutMe} — “About me” speaking prompts`);
+  push();
+  for (const a of c.aboutMe) {
+    push(`- [ ] **${a.questionFr}** — ${a.questionEn} \`${a.topic}\``);
+    push(`  - Starter: **${a.starterFr}** — ${a.starterEn}`);
+  }
+  push();
+
   push(`## ${SOURCE_FILES.uiVocabulary} — Interface labels (language ladder)`);
   push();
   c.uiVocabulary.forEach((l) => push(`- [ ] **${l.fr}** — ${l.en} \`${l.key}\``));
@@ -174,5 +182,5 @@ function countStrings(c: ContentBundle): number {
   for (const s of [...c.cafe, c.onboarding.roleplay]) {
     for (const node of Object.values(s.nodes)) n += 1 + node.replies.length;
   }
-  return n + c.myths.length;
+  return n + c.myths.length + c.aboutMe.length * 2;
 }

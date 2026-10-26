@@ -1,0 +1,194 @@
+.counter {
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.lesson,
+.screen {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.screen {
+  animation: in var(--t-med) var(--ease);
+}
+
+.screenTitle {
+  font-size: 26px;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gilt-text);
+}
+
+.introCard,
+.itemCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 26px 20px;
+  border-radius: var(--r-card);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  text-align: center;
+}
+
+.introText {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+/* Studied French: sans-serif, large (spec §11.2). */
+.itemFr {
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.itemEn {
+  font-size: 19px;
+}
+
+.soundTitle {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.soundEn {
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.notes {
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.audioRow {
+  display: flex;
+  gap: 10px;
+}
+
+.pairList {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pairList li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pairWord {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+}
+
+.pairWord b {
+  display: block;
+  font-size: 19px;
+}
+
+.pairEn {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.vs {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.pairChoices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.choice {
+  min-height: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border-radius: var(--r-button);
+  border: 1px solid var(--chip-border);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.choice b {
+  font-size: 24px;
+}
+
+.choice:disabled {
+  cursor: default;
+}
+
+.choiceRight {
+  border: 2px solid var(--ink);
+  background: var(--surface-warm);
+}
+
+.choiceWrong {
+  border-style: dashed;
+  color: var(--muted);
+}
+
+.feedback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 17px;
+}
+
+.moment {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.question {
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.starter {
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.starter b {
+  color: var(--ink);
+}
+
+@keyframes in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}

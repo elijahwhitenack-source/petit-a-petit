@@ -24,6 +24,10 @@ export const DEFAULT_SESSION_MINUTES: SessionMinutes = 15;
 // Audio (spec §12.1)
 export const SPEECH_RATE_NORMAL = 0.95;
 export const SPEECH_RATE_SLOW = 0.7;
+/** "Messy" real-speed versions play a little faster than normal. */
+export const SPEECH_RATE_FAST = 1.1;
+/** A short breath before audio that starts on its own, so it never sounds abrupt. */
+export const AUTOPLAY_DELAY_MS = 300;
 export const MAX_RECORDING_SECONDS = 10;
 
 // Greeting switches from Bonjour to Bonsoir at this hour (spec §10.2)

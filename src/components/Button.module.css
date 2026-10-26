@@ -1,0 +1,43 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  border-radius: var(--r-button);
+  font-weight: 600;
+  font-size: 17px;
+  transition:
+    background var(--t-fast) var(--ease),
+    opacity var(--t-fast) var(--ease);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.primary {
+  min-height: 56px;
+  border: 0;
+  background: var(--gilt-text);
+  color: var(--on-primary);
+}
+
+.secondary {
+  min-height: 52px;
+  border: 1px solid var(--chip-border);
+  background: transparent;
+  color: var(--ink);
+}
+
+.quiet {
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 15px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

@@ -1,0 +1,50 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.dots {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 7px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1.5px solid var(--gilt-line);
+}
+
+.filled {
+  background: var(--gilt-text);
+  border-color: var(--gilt-text);
+}
+
+.count {
+  font-weight: 600;
+}
+
+.sub {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.navy .count {
+  color: var(--surface);
+}
+
+.navy .sub {
+  color: var(--on-navy-muted);
+}
+
+.navy .dot {
+  border-color: var(--gold-on-navy);
+}
+
+.navy .filled {
+  background: var(--gold-on-navy);
+}

@@ -121,9 +121,14 @@ describe('personalization', () => {
 
   it('uses female forms by default and male forms when set', () => {
     const item = getItem('chunk.enchantee');
-    expect(pickFr(item, her)).toBe('Enchantée !');
-    expect(pickFr(item, { ...her, gender: 'male' })).toBe('Enchanté !');
-    expect(pickFr(getItem('chunk.merci'), { ...her, gender: 'male' })).toBe('Merci !');
+    expect(pickFr(item, her)).toBe('Enchantée\u00a0!');
+    expect(pickFr(item, { ...her, gender: 'male' })).toBe('Enchanté\u00a0!');
+    expect(pickFr(getItem('chunk.merci'), { ...her, gender: 'male' })).toBe('Merci\u00a0!');
+  });
+
+  it('keeps French punctuation attached to its word', () => {
+    expect(getItem('chunk.pardon-question').fr).toBe('Pardon\u00a0?');
+    expect(getItem('chunk.ah-bon').fr).toBe('Ah bon\u00a0?');
   });
 
   it('hides placeholder values from personal.json', () => {

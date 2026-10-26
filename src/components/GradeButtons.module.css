@@ -1,0 +1,22 @@
+.row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 10px;
+}
+
+.grade {
+  min-height: 56px;
+  border-radius: var(--r-button);
+  border: 0;
+  background: var(--gilt-text);
+  color: var(--on-primary);
+  font-weight: 600;
+  font-size: 17px;
+}
+
+.again {
+  background: transparent;
+  border: 1px solid var(--chip-border);
+  color: var(--ink);
+}

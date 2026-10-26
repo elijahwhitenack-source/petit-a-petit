@@ -1,0 +1,75 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.mic {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 0;
+  display: grid;
+  place-items: center;
+  background: var(--gilt-text);
+  color: var(--on-primary);
+  transition: transform var(--t-fast) var(--ease);
+}
+
+.recording {
+  background: var(--ink);
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+  max-width: 320px;
+}
+
+.pill {
+  min-height: 44px;
+  padding: 0 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: var(--r-chip);
+  border: 1px solid var(--chip-border);
+  background: var(--surface-warm);
+  font-weight: 600;
+}
+
+.check {
+  text-align: center;
+}
+
+.link {
+  min-height: 44px;
+  border: 0;
+  background: none;
+  color: var(--gilt-text);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.heard {
+  font-size: 15px;
+  color: var(--ink);
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.06);
+  }
+}

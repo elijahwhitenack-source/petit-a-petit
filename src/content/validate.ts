@@ -258,6 +258,13 @@ export function validateContent(c: ContentBundle): string[] {
   [...c.onboarding.soundItemIds, ...c.onboarding.chunkItemIds].forEach((id) => needItem('onboarding', id));
   if (c.onboarding.soundItemIds.length !== 5) err('onboarding', 'the micro-session uses five sounds (spec §10.1)');
 
+  // ---- about-me prompts ----
+  for (const a of c.aboutMe) {
+    const w = `about-me ${a.topic}`;
+    for (const f of ['topic', 'questionFr', 'questionEn', 'starterFr', 'starterEn'] as const) text(w, a[f], f);
+    verifiedFlag(w, a.verified);
+  }
+
   // ---- UI vocabulary (language ladder) ----
   for (const l of c.uiVocabulary) {
     text(l.key, l.en, 'en');

@@ -1,0 +1,42 @@
+.button {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border-radius: 999px;
+  border: 1px solid var(--chip-border);
+  background: var(--surface);
+  color: var(--ink);
+  transition: background var(--t-fast) var(--ease);
+}
+
+.small {
+  min-width: 44px;
+  height: 44px;
+  padding: 0 10px;
+}
+
+.large {
+  width: 76px;
+  height: 76px;
+}
+
+.navy {
+  background: transparent;
+  border-color: var(--gold-on-navy);
+  color: var(--surface);
+}
+
+.playing {
+  background: var(--surface-warm);
+}
+
+.navy.playing {
+  background: var(--navy-2);
+}
+
+.slow {
+  font-size: 13px;
+  font-weight: 600;
+}

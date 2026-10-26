@@ -23,6 +23,8 @@ export interface SrsCard {
   fsrs: Card;
   suspended: boolean;
   createdAt: number;
+  /** Most recent rating, for the "mastered" rule (spec §7.6). */
+  lastRating?: Grade;
 }
 
 export type Grade = 1 | 2 | 3 | 4;
@@ -101,4 +103,6 @@ export interface Settings {
   lastBackupAt?: number;
   onboardingDone: boolean;
   storagePersisted?: boolean;
+  /** One-time note when the device has no French voice (spec §12.1). */
+  noVoiceNoticeDismissed?: boolean;
 }

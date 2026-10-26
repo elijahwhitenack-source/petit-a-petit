@@ -29,3 +29,22 @@ Choices made where `PETIT_A_PETIT_SPEC.md` was ambiguous, or where the build env
 20. **Café corrections are gentle tips.** In scripted v1 conversations she can't say anything wrong, so "corrections" are usage tips. A tip with `when` is shown only if she passed that node.
 21. **Paintings ship with `image: null`.** Images aren't downloaded yet, so the app shows the spec's elegant placeholder. All eight are listed in `CONTENT_REVIEW.md` → "Images needed".
 22. **Extra culture content** beyond the spec's seeds is two myths (Napoleon's height, the Eiffel Tower's 20-year permit), each with `needsSource: true`.
+
+## Milestones 3–5 — Review engine, audio, Today and the session player
+
+23. **First review is tomorrow.** A newly introduced item's cards are first due at local midnight, not immediately. Otherwise finishing a lesson put a wall of brand-new cards into the very next session. Cards practiced inside the lesson still get FSRS's short-term steps.
+24. **The daily new-item limit gates lessons, not single items.** A lesson may start while she's under the limit (10 by default), even if it then runs a little over, so a lesson is never cut in half. Above 60 due reviews, no new lesson is offered, and Today says why in one line.
+25. **Typed answers are lenient about punctuation.** Besides the spec's rules (§7.4), commas, ellipses and guillemets are ignored too, and œ may be typed as oe. Punctuation is never what's being tested.
+26. **Lesson practice uses one card per item.** It's the fill-in card if the item has one, else listening, else recognition. That keeps a practice step short, and each rating goes through FSRS.
+27. **The minimal-pair drill in a lesson is ungraded** ear training (six rounds). The minimal-pair card is graded later, in reviews.
+28. **Recordings are never stored.** The spec's optional "Keep" isn't built: it would need a new table for audio blobs, and nothing else depends on it.
+29. **Speaking a Café reply.** Where speech recognition exists, the mic listens, shows "Here's what I heard", and sends the closest suggested reply when it's a good match. It's never a grade. Where recognition is missing, the mic is hidden and she taps a reply.
+30. **The Café conversation engine was built in milestone 5,** not 7, because the 30-minute session and the unit roleplay steps both need it. Milestone 7 adds the Café home screen.
+31. **A session row is saved once at least one step is finished.** Quitting early still counts toward the consistency dots, because quitting is never framed as failure.
+32. **Audio:**
+    - Speech is primed on the first tap, because iOS blocks speech that doesn't start inside a tap.
+    - Lines that start on their own wait 300 ms first, so they never sound abrupt.
+    - Every spoken line has a timeout, because some engines never report that they finished.
+    - Pre-recorded files are found through a build-time list (`virtual:audio-manifest`), so the app never probes the network for missing files.
+33. **French spacing is non-breaking.** The space before ? ! : ; » and after « becomes a non-breaking space when content loads, so punctuation never wraps onto its own line. The JSON and `CONTENT_REVIEW.md` keep plain spaces.
+34. **Speaking moments rotate daily:** repeat a phrase she knows, describe the painting of the week, or answer an "about me" question. The "about me" prompts live in `about-me.json` and are drafts like all the other French.

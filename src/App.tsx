@@ -6,6 +6,7 @@ import { Journey } from './screens/Journey';
 import { Cafe } from './screens/Cafe';
 import { Notebook } from './screens/Notebook';
 import { Settings } from './screens/Settings';
+import { Session } from './screens/Session';
 import styles from './App.module.css';
 
 /** The four main tabs share the bottom tab bar; full-screen flows (session, chat) won't. */
@@ -30,6 +31,7 @@ export function App() {
             <Route path="/notebook" element={<Notebook />} />
           </Route>
           <Route path="/settings" element={<Settings />} />
+          <Route path="/session" element={<Session />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </div>

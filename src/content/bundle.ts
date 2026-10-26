@@ -15,6 +15,7 @@ import paintings from './paintings.json' with { type: 'json' };
 import canDo from './can-do.json' with { type: 'json' };
 import listeningTest from './listening-test.json' with { type: 'json' };
 import onboarding from './onboarding.json' with { type: 'json' };
+import aboutMe from './about-me.json' with { type: 'json' };
 import uiVocabulary from './ui-vocabulary.json' with { type: 'json' };
 import type { ContentBundle } from './types.ts';
 
@@ -32,6 +33,7 @@ export const CONTENT = {
   canDo,
   listeningTest,
   onboarding,
+  aboutMe,
   uiVocabulary,
 } as unknown as ContentBundle;
 
@@ -52,5 +54,6 @@ export const SOURCE_FILES = {
   canDo: 'can-do.json',
   listeningTest: 'listening-test.json',
   onboarding: 'onboarding.json',
+  aboutMe: 'about-me.json',
   uiVocabulary: 'ui-vocabulary.json',
 } as const;
