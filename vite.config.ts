@@ -1,8 +1,9 @@
+/// <reference types="vitest/config" />
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
-// GitHub Pages project site: https://elijahwhitenack-source.github.io/Nihongi-dash/
+// GitHub Pages serves the app from /<repo>/. Change this if the repo is renamed.
 const BASE = '/Nihongi-dash/';
 
 export default defineConfig({
@@ -10,33 +11,39 @@ export default defineConfig({
   plugins: [
     react(),
     VitePWA({
-      registerType: 'autoUpdate',
-      includeAssets: ['icon.svg'],
-      // autoUpdate + clientsClaim/skipWaiting so the new build cleanly
-      // replaces the old single-file service worker at this same scope.
+      registerType: 'prompt',
+      includeAssets: ['icons/favicon.svg', 'icons/apple-touch-icon-180.png'],
       workbox: {
-        clientsClaim: true,
-        skipWaiting: true,
-        globPatterns: ['**/*.{js,css,html,svg,woff2,png}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,jpg,webp,woff2,json,mp3}'],
+        navigateFallback: `${BASE}index.html`,
       },
       manifest: {
-        name: 'Nihongo Dash',
-        short_name: 'Nihongo',
-        description: 'Personal Japanese study — kana, vocab, grammar, kanji toward JLPT N3',
-        start_url: '.',
-        scope: '.',
+        name: 'Petit à Petit',
+        short_name: 'Petit à Petit',
+        description: 'French, little by little.',
         display: 'standalone',
-        orientation: 'portrait-primary',
-        background_color: '#12121a',
-        theme_color: '#12121a',
+        orientation: 'portrait',
+        theme_color: '#F6F1E7',
+        background_color: '#F6F1E7',
+        start_url: BASE,
+        scope: BASE,
         icons: [
-          { src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' },
+          { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+          {
+            src: 'icons/maskable-512.png',
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'maskable',
+          },
         ],
       },
     }),
   ],
-  build: {
-    target: 'es2021',
-    sourcemap: false,
+  test: {
+    environment: 'jsdom',
+    include: ['src/**/*.test.{ts,tsx}'],
+    exclude: ['**/node_modules/**', '**/dist/**', '**/._*'],
+    setupFiles: ['src/tests/setup.ts'],
   },
 });

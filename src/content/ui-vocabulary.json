@@ -1,0 +1,17 @@
+[
+  { "key": "tab.today", "en": "Today", "fr": "Aujourd'hui", "itemId": "word.aujourdhui", "taughtIn": "phase1" },
+  { "key": "tab.journey", "en": "Journey", "fr": "Le Voyage", "itemId": "word.le-voyage", "taughtIn": "phase1" },
+  { "key": "tab.cafe", "en": "Café", "fr": "Café", "itemId": null, "taughtIn": "same word; always unlocked" },
+  { "key": "tab.notebook", "en": "Notebook", "fr": "Mon Carnet", "itemId": "word.mon-carnet", "taughtIn": "phase2" },
+  { "key": "btn.start", "en": "Start", "fr": "Commencer", "itemId": "word.commencer", "taughtIn": "phase2" },
+  { "key": "btn.next", "en": "Next", "fr": "Suivant", "itemId": "word.suivant", "taughtIn": "phase1" },
+  { "key": "btn.back", "en": "Back", "fr": "Retour", "itemId": "word.retour", "taughtIn": "phase1" },
+  { "key": "btn.done", "en": "Done", "fr": "Terminé", "itemId": "word.termine", "taughtIn": "phase1" },
+  { "key": "step.review", "en": "Review", "fr": "Révision", "itemId": "word.revision", "taughtIn": "phase2" },
+  { "key": "step.listen", "en": "Listen", "fr": "Écouter", "itemId": "word.ecouter", "taughtIn": "phase1" },
+  { "key": "step.speak", "en": "Speak", "fr": "Parler", "itemId": "word.parler", "taughtIn": "phase1" },
+  { "key": "step.read", "en": "Read", "fr": "Lire", "itemId": "word.lire", "taughtIn": "phase2" },
+  { "key": "nav.settings", "en": "Settings", "fr": "Réglages", "itemId": "word.reglages", "taughtIn": "phase2" },
+  { "key": "greet.evening", "en": "Good evening", "fr": "Bonsoir", "itemId": "chunk.bonsoir", "taughtIn": "phase1" },
+  { "key": "greet.morning", "en": "Good morning", "fr": "Bonjour", "itemId": "chunk.bonjour", "taughtIn": "phase1" }
+]

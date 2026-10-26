@@ -1,0 +1,44 @@
+.date {
+  margin-bottom: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--gilt-text);
+}
+
+.question {
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.pills {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.pill {
+  min-height: 48px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--chip-border);
+  background: transparent;
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 17px;
+  transition:
+    background var(--t-fast) var(--ease),
+    color var(--t-fast) var(--ease);
+}
+
+.selected {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--ground);
+}
+
+.rule {
+  border: 0;
+  height: 2px;
+  margin: 0;
+  background: var(--border);
+}

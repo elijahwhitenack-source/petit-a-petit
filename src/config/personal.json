@@ -1,0 +1,16 @@
+{
+  "recipientName": "[RECIPIENT_NAME]",
+  "speakerGender": "female",
+  "nationality": { "fr": "américaine", "en": "American" },
+  "dreamDestination": "[DREAM_DESTINATION]",
+  "giftNote": "[GIFT_NOTE]",
+  "giverSignature": "[GIVER_SIGNATURE]",
+  "aboutMe": [
+    { "topic": "home", "en": "[WHERE SHE LIVES / IS FROM]" },
+    { "topic": "work", "en": "[HER WORK]" },
+    { "topic": "pets", "en": "[PETS, IF ANY]" },
+    { "topic": "hobbies", "en": "[HOBBIES]" },
+    { "topic": "food", "en": "[FAVORITE FOODS]" }
+  ],
+  "interests": ["food", "history", "art", "royal families", "French aesthetic"]
+}

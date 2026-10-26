@@ -1,0 +1,22 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  padding: 20px;
+}
+
+.navy {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--surface);
+  --eyebrow-color: var(--gold-on-navy);
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--eyebrow-color, var(--gilt-text));
+}

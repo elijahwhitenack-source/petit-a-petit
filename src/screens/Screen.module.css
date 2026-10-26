@@ -1,0 +1,65 @@
+/* Shared layout for the four tab screens. */
+.page {
+  padding: calc(var(--pad-page) + env(safe-area-inset-top)) var(--pad-page)
+    calc(var(--tabbar-h) + env(safe-area-inset-bottom) + var(--pad-page));
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-section);
+  animation: fade var(--t-med) var(--ease);
+}
+
+.header {
+  padding-top: 32px;
+}
+
+.subtitle {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.headerRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.iconButton {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  margin-top: 4px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.soon {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.soon h2 {
+  margin-bottom: 6px;
+}
+
+.soonList {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}

@@ -1,0 +1,17 @@
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--gilt-line);
+  margin: 0;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: var(--gilt-line);
+}
+
+.diamond {
+  flex: none;
+}

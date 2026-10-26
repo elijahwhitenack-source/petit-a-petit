@@ -1,0 +1,6 @@
+/* Phone-first single column, centered on tablet/desktop (spec §17). */
+.column {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  min-height: 100dvh;
+}

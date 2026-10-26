@@ -1,0 +1,35 @@
+/* Design tokens (spec §11). Light theme only in v1. */
+:root {
+  --ground: #f6f1e7; /* page background (cream) */
+  --surface: #fffdf8; /* cards, tab bar */
+  --surface-warm: #f3ebdc; /* number badges, avatar */
+  --ink: #1e2a44; /* primary text, navy cards */
+  --navy-2: #2b3a5c; /* image placeholder on navy */
+  --muted: #5b6273; /* secondary text on cream */
+  --gilt-text: #7a5c24; /* gold text, primary button background */
+  --gilt-line: #b8955a; /* decorative lines, outlines only (not for text) */
+  --gold-on-navy: #d9c08c; /* labels and borders on navy */
+  --on-navy-muted: #d8d2c4; /* secondary text on navy */
+  --border: #e2d6bf;
+  --border-soft: #efe6d4; /* dividers inside cards */
+  --chip-border: #c9b48a;
+  --on-primary: #fffdf8; /* text on gilt button */
+
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Source Sans 3', -apple-system, 'Helvetica Neue', Arial, sans-serif;
+
+  --r-card: 18px;
+  --r-button: 16px;
+  --r-pill: 14px;
+  --r-box: 12px;
+  --r-chip: 22px;
+
+  --pad-page: 24px;
+  --gap-section: 22px;
+  --tabbar-h: 64px;
+  --max-w: 480px;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t-fast: 150ms;
+  --t-med: 220ms;
+}
