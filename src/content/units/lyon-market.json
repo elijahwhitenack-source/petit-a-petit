@@ -1,0 +1,209 @@
+{
+  "id": "unit.lyon-market",
+  "title": "Lyon · At the market",
+  "phase": 3,
+  "number": 2,
+  "city": "Lyon",
+  "skill": "At the market and cheese shop: quantities, du / de la / des",
+  "salonId": "salon.la-table",
+  "twin": {
+    "id": "card.twin.comte",
+    "title": "Comté and the covered market",
+    "en": "Comté is a cow's-milk cheese from the Jura mountains, aged for at least four months; long-aged wheels (18 months or more) taste nuttier. In Lyon, the covered market Les Halles de Lyon Paul Bocuse is named after the city's most famous chef.",
+    "source": "",
+    "needsSource": true,
+    "verified": false
+  },
+  "items": [
+    {
+      "id": "chunk.quest-ce-que-je-vous-sers",
+      "kind": "chunk",
+      "fr": "Qu'est-ce que je vous sers ?",
+      "en": "What can I get you?",
+      "verified": false
+    },
+    {
+      "id": "chunk.du-fromage",
+      "kind": "chunk",
+      "fr": "du fromage",
+      "en": "some cheese",
+      "notes": "« du » = some, with masculine words: du fromage, du comté, du pain.",
+      "cloze": { "fr": "Je voudrais ___ fromage, s'il vous plaît.", "answer": "du" },
+      "verified": false
+    },
+    {
+      "id": "chunk.de-la-creme",
+      "kind": "chunk",
+      "fr": "de la crème",
+      "en": "some cream",
+      "notes": "« de la » = some, with feminine words: de la crème, de la baguette.",
+      "cloze": { "fr": "Vous avez ___ crème fraîche ?", "answer": "de la" },
+      "verified": false
+    },
+    {
+      "id": "chunk.des-oeufs",
+      "kind": "chunk",
+      "fr": "des œufs",
+      "en": "some eggs",
+      "alt": ["des oeufs"],
+      "notes": "« des » = some, with plurals. In « œufs », the f is silent: « dé-zeu ».",
+      "cloze": { "fr": "Je voudrais ___ œufs, s'il vous plaît.", "answer": "des" },
+      "verified": false
+    },
+    {
+      "id": "chunk.combien-de-grammes",
+      "kind": "chunk",
+      "fr": "Combien de grammes ?",
+      "en": "How many grams?",
+      "cloze": { "fr": "Combien de ___ ?", "answer": "grammes" },
+      "verified": false
+    },
+    { "id": "word.cent", "kind": "word", "fr": "cent", "en": "one hundred", "notes": "The t is silent: « san ».", "verified": false },
+    {
+      "id": "word.deux-cents-grammes",
+      "kind": "word",
+      "fr": "deux cents grammes",
+      "en": "two hundred grams",
+      "alt": ["200 grammes", "deux cents"],
+      "cloze": { "fr": "___ cents grammes, s'il vous plaît.", "answer": "deux" },
+      "verified": false
+    },
+    { "id": "word.trois-cents", "kind": "word", "fr": "trois cents", "en": "three hundred", "alt": ["300"], "verified": false },
+    {
+      "id": "word.un-morceau-de",
+      "kind": "word",
+      "fr": "un morceau de…",
+      "en": "a piece of…",
+      "alt": ["un morceau de", "un morceau"],
+      "cloze": { "fr": "Un ___ de comté, s'il vous plaît.", "answer": "morceau" },
+      "verified": false
+    },
+    { "id": "chunk.pas-de-souci", "kind": "chunk", "fr": "Pas de souci !", "en": "No problem!", "alt": ["Pas de souci", "Pas de soucis"], "verified": false },
+    { "id": "word.affine", "kind": "word", "fr": "affiné", "en": "aged (cheese)", "verified": false },
+    {
+      "id": "sentence.ca-fait",
+      "kind": "sentence",
+      "fr": "Ça fait six euros quarante.",
+      "en": "That comes to six euros forty.",
+      "notes": "Vendors often say just « Six quarante ».",
+      "cloze": { "fr": "Ça ___ six euros quarante.", "answer": "fait" },
+      "verified": false
+    }
+  ],
+  "lessons": [
+    {
+      "id": "unit.lyon-market.step1",
+      "title": "Hear it",
+      "phase": 3,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "Saturday at a Lyon cheese shop. Madame Renard talks fast and loves her cheese. Listen first — the numbers are the hard part."
+        },
+        {
+          "type": "listen",
+          "title": "At the cheese shop",
+          "audioId": "dlg.lyon-market",
+          "lines": [
+            { "speaker": "npc", "name": "Madame Renard", "fr": "Bonjour ! Qu'est-ce que je vous sers aujourd'hui ?", "en": "Hello! What can I get you today?", "messy": "Bonjour ! Qu'est-c'que j'vous sers ?" },
+            { "speaker": "me", "fr": "Bonjour ! Je voudrais du comté, s'il vous plaît.", "en": "Hello! I'd like some Comté, please." },
+            {
+              "speaker": "npc",
+              "name": "Madame Renard",
+              "fr": "Bien sûr. Vous en voulez combien de grammes ? Il est affiné dix-huit mois.",
+              "en": "Of course. How many grams would you like? It's aged eighteen months.",
+              "simple": "Pas de souci ! Combien de grammes ? Deux cents ? Trois cents ?",
+              "simpleEn": "No problem! How many grams? Two hundred? Three hundred?",
+              "messy": "Bien sûr. Vous en voulez combien ? Il est affiné dix-huit mois.",
+              "curveball": true
+            },
+            { "speaker": "me", "fr": "Pardon ? Vous pouvez répéter plus lentement ?", "en": "Sorry? Can you repeat more slowly?" },
+            { "speaker": "npc", "name": "Madame Renard", "fr": "Pas de souci ! Combien de grammes ? Deux cents ? Trois cents ?", "en": "No problem! How many grams? Two hundred? Three hundred?" },
+            { "speaker": "me", "fr": "Deux cents grammes, s'il vous plaît.", "en": "Two hundred grams, please." },
+            { "speaker": "npc", "name": "Madame Renard", "fr": "Voilà ! Et avec ceci ?", "en": "Here you go! Anything else?", "messy": "Voilà ! Et avec ça ?" },
+            { "speaker": "me", "fr": "C'est tout, merci. C'est combien ?", "en": "That's all, thank you. How much is it?" },
+            { "speaker": "npc", "name": "Madame Renard", "fr": "Ça fait six euros quarante.", "en": "That comes to six euros forty.", "messy": "Six quarante." },
+            { "speaker": "me", "fr": "Voilà. Merci, bonne journée !", "en": "Here you go. Thank you, have a nice day!" },
+            { "speaker": "npc", "name": "Madame Renard", "fr": "Merci à vous ! Bonne journée !", "en": "Thank you! Have a nice day!" }
+          ]
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "unit.lyon-market.step2",
+      "title": "Learn the chunks",
+      "phase": 3,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "French always says “some”. Masculine words take « du », feminine words take « de la », plurals take « des »: du fromage, de la crème, des œufs."
+        },
+        { "type": "items", "itemIds": ["chunk.quest-ce-que-je-vous-sers", "chunk.du-fromage", "chunk.de-la-creme", "chunk.des-oeufs"] },
+        { "type": "items", "itemIds": ["chunk.combien-de-grammes", "word.cent", "word.deux-cents-grammes", "word.trois-cents"] },
+        { "type": "items", "itemIds": ["word.un-morceau-de", "chunk.pas-de-souci", "word.affine", "sentence.ca-fait"] },
+        { "type": "culture", "cardId": "card.twin.comte" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "unit.lyon-market.step3",
+      "title": "Practice",
+      "phase": 3,
+      "steps": [
+        {
+          "type": "practice",
+          "itemIds": [
+            "chunk.du-fromage",
+            "chunk.de-la-creme",
+            "chunk.des-oeufs",
+            "chunk.combien-de-grammes",
+            "word.deux-cents-grammes",
+            "word.un-morceau-de",
+            "sentence.ca-fait"
+          ]
+        },
+        { "type": "speak", "itemId": "word.deux-cents-grammes" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "unit.lyon-market.step4",
+      "title": "Hear the messy version",
+      "phase": 3,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "At real speed, « Qu'est-ce que je vous sers ? » shrinks to « Qu'est-c'que j'vous sers ? », and prices lose their euros: « Six quarante. »"
+        },
+        {
+          "type": "listen",
+          "title": "At the cheese shop — real speed",
+          "audioId": "dlg.lyon-market.messy",
+          "messy": true,
+          "lines": [
+            { "speaker": "npc", "name": "Madame Renard", "fr": "Bonjour ! Qu'est-ce que je vous sers aujourd'hui ?", "en": "Hello! What can I get you today?", "messy": "Bonjour ! Qu'est-c'que j'vous sers ?" },
+            { "speaker": "me", "fr": "Bonjour ! Je voudrais du comté, s'il vous plaît.", "en": "Hello! I'd like some Comté, please." },
+            { "speaker": "npc", "name": "Madame Renard", "fr": "Bien sûr. Vous en voulez combien de grammes ?", "en": "Of course. How many grams would you like?", "messy": "Bien sûr. Vous en voulez combien ?" },
+            { "speaker": "me", "fr": "Deux cents grammes, s'il vous plaît.", "en": "Two hundred grams, please." },
+            { "speaker": "npc", "name": "Madame Renard", "fr": "Ça fait six euros quarante.", "en": "That comes to six euros forty.", "messy": "Six quarante." }
+          ]
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "unit.lyon-market.step5",
+      "title": "Roleplay it",
+      "phase": 3,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "Madame Renard is waiting. She may be out of something, and she'll ask questions you don't expect. Rescue phrases are right there."
+        },
+        { "type": "cafe", "scriptId": "cafe.lyon-fromagerie" }
+      ],
+      "verified": false
+    }
+  ]
+}

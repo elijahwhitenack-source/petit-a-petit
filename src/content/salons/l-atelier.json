@@ -1,0 +1,29 @@
+{
+  "id": "salon.l-atelier",
+  "name": "L'Atelier",
+  "en": "The Studio",
+  "blurb": "Monet, Courbet, Delacroix, Paris's museums.",
+  "teaches": "Describing · giving opinions · je trouve que…",
+  "items": [
+    {
+      "id": "sentence.je-trouve-ce-tableau",
+      "kind": "sentence",
+      "fr": "Je trouve ce tableau magnifique.",
+      "en": "I find this painting magnificent.",
+      "notes": "« Je trouve… » (I find…) is the everyday way to give an opinion.",
+      "cloze": { "fr": "Je ___ ce tableau magnifique.", "answer": "trouve" },
+      "verified": false
+    }
+  ],
+  "cards": [
+    {
+      "id": "card.atelier.opinions",
+      "title": "Saying what you think",
+      "en": "« Je trouve que… » means “I think that…”, and the French use it constantly in museums and cafés alike: « Je trouve que les couleurs sont belles » — I think the colors are beautiful.",
+      "fr": "Je trouve que les couleurs sont belles.",
+      "source": "",
+      "needsSource": false,
+      "verified": false
+    }
+  ]
+}

@@ -1,14 +1,17 @@
 /// <reference types="vitest/config" />
+import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
+import { contentPipeline } from './src/content/pipeline.ts';
 
 // GitHub Pages serves the app from /<repo>/. Change this if the repo is renamed.
-const BASE = '/Nihongi-dash/';
+const BASE = '/petit-a-petit/';
 
 export default defineConfig({
   base: BASE,
   plugins: [
+    contentPipeline(fileURLToPath(new URL('./CONTENT_REVIEW.md', import.meta.url))),
     react(),
     VitePWA({
       registerType: 'prompt',

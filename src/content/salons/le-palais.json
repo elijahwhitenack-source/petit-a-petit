@@ -1,0 +1,28 @@
+{
+  "id": "salon.le-palais",
+  "name": "Le Palais",
+  "en": "The Palace",
+  "blurb": "Versailles, kings and queens, the Revolution.",
+  "teaches": "Telling stories in the past tense",
+  "items": [
+    {
+      "id": "sentence.louis-xiv-a-construit",
+      "kind": "sentence",
+      "fr": "Louis XIV a construit le château de Versailles.",
+      "en": "Louis XIV built the Palace of Versailles.",
+      "notes": "« a construit » = built. The past tense here is « avoir » + the past form of the verb. Say « Louis Quatorze ».",
+      "cloze": { "fr": "Louis XIV a ___ le château de Versailles.", "answer": "construit" },
+      "verified": false
+    }
+  ],
+  "cards": [
+    {
+      "id": "card.palais.versailles",
+      "title": "Not quite from scratch",
+      "en": "Louis XIV didn't build Versailles from nothing. He transformed and hugely expanded his father Louis XIII's hunting lodge, starting in the 1660s, and moved the royal court there in 1682.",
+      "source": "",
+      "needsSource": true,
+      "verified": false
+    }
+  ]
+}

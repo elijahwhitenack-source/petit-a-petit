@@ -17,7 +17,7 @@ npm run preview    # serve the production build
 ## Deploy
 
 Every push to `main` builds and deploys to GitHub Pages through `.github/workflows/deploy.yml`:
-<https://elijahwhitenack-source.github.io/Nihongi-dash/>
+<https://elijahwhitenack-source.github.io/petit-a-petit/>
 
 ## Install on iPhone
 

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "myth.brioche",
+    "fr": "« Qu'ils mangent de la brioche ! »",
+    "en": "“Let them eat cake!” — did Marie Antoinette really say it?",
+    "answer": "myth",
+    "explanation": "Historians have found no evidence that she said it. A similar line appears in Jean-Jacques Rousseau's Confessions, written when she was still a child in Austria, years before she came to France.",
+    "source": "",
+    "needsSource": true,
+    "verified": false
+  },
+  {
+    "id": "myth.napoleon-short",
+    "fr": "« Napoléon était tout petit. »",
+    "en": "“Napoleon was tiny.”",
+    "answer": "myth",
+    "explanation": "He was about 1.69 m (5 ft 7 in), roughly average for a Frenchman of his time. The legend comes partly from confusing old French inches with English ones, and partly from British cartoons that drew him small.",
+    "source": "",
+    "needsSource": true,
+    "verified": false
+  },
+  {
+    "id": "myth.eiffel-temporary",
+    "fr": "« La tour Eiffel devait être démolie. »",
+    "en": "“The Eiffel Tower was supposed to be torn down.”",
+    "answer": "true",
+    "explanation": "It was built for the 1889 World's Fair with a permit for 20 years. It survived partly because it proved useful as a giant radio antenna.",
+    "source": "",
+    "needsSource": true,
+    "verified": false
+  }
+]

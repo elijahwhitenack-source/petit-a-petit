@@ -1,0 +1,31 @@
+{
+  "soundItemIds": ["word.tu", "word.rue", "word.france", "word.bon", "word.vin"],
+  "chunkItemIds": ["chunk.bonjour", "chunk.merci", "chunk.pardon", "chunk.je-ne-comprends-pas"],
+  "roleplay": {
+    "id": "cafe.onboarding",
+    "character": { "name": "Antoine", "role": "Waiter", "place": "Café · Paris", "monogram": "A" },
+    "unitId": null,
+    "difficulty": "gentle",
+    "start": "n1",
+    "nodes": {
+      "n1": {
+        "npc": {
+          "fr": "Bonjour madame ! Qu'est-ce que je vous sers ?",
+          "frMale": "Bonjour monsieur ! Qu'est-ce que je vous sers ?",
+          "en": "Hello, ma'am! What can I get you?",
+          "simple": "Bonjour ! Un café ?",
+          "simpleEn": "Hello! A coffee?",
+          "curveball": true
+        },
+        "replies": [{ "fr": "Oui, un café, merci !", "en": "Yes, a coffee, thank you!", "next": "end" }]
+      },
+      "end": {
+        "npc": { "fr": "Et voilà ! Bonne journée !", "en": "Here you go! Have a nice day!" },
+        "replies": []
+      }
+    },
+    "curveballs": ["n1"],
+    "corrections": [{ "tip": "You just survived your first French exchange. Tapping « Pardon ? » is exactly what real travelers do." }],
+    "verified": false
+  }
+}

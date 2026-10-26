@@ -1,0 +1,28 @@
+{
+  "id": "salon.la-table",
+  "name": "La Table",
+  "en": "The Table",
+  "blurb": "Markets, cheese, recipes, café culture.",
+  "teaches": "Ordering · quantities · du, de la, des",
+  "items": [
+    {
+      "id": "sentence.fromage-baguette-fraises",
+      "kind": "sentence",
+      "fr": "Je voudrais du fromage, de la baguette et des fraises.",
+      "en": "I'd like some cheese, some baguette, and some strawberries.",
+      "notes": "du + masculine, de la + feminine, des + plural.",
+      "cloze": { "fr": "Je voudrais du fromage, ___ baguette et des fraises.", "answer": "de la" },
+      "verified": false
+    }
+  ],
+  "cards": [
+    {
+      "id": "card.table.some",
+      "title": "French always says “some”",
+      "en": "English can say “I'd like cheese”. French can't: it needs du (masculine), de la (feminine) or des (plural). Du fromage, de la baguette, des fraises — a whole picnic in one sentence.",
+      "source": "",
+      "needsSource": false,
+      "verified": false
+    }
+  ]
+}

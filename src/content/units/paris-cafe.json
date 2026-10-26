@@ -1,0 +1,183 @@
+{
+  "id": "unit.paris-cafe",
+  "title": "Paris · At the café",
+  "phase": 3,
+  "number": 1,
+  "city": "Paris",
+  "skill": "At the café: ordering, paying",
+  "salonId": "salon.la-table",
+  "twin": {
+    "id": "card.twin.procope",
+    "title": "Le Procope",
+    "en": "Le Procope, on the Left Bank, is often described as the oldest café in Paris, dating to the late 17th century. Over the centuries, writers and thinkers met there to argue over coffee.",
+    "source": "",
+    "needsSource": true,
+    "verified": false
+  },
+  "items": [
+    { "id": "chunk.vous-desirez", "kind": "chunk", "fr": "Vous désirez ?", "en": "What would you like?", "notes": "What servers say instead of “Can I help you?”.", "verified": false },
+    {
+      "id": "word.cafe-creme",
+      "kind": "word",
+      "fr": "un café crème",
+      "en": "a coffee with steamed milk",
+      "alt": ["café crème", "un crème"],
+      "notes": "Parisians often shorten it to « un crème ».",
+      "cloze": { "fr": "Je voudrais un café ___, s'il vous plaît.", "answer": "crème" },
+      "verified": false
+    },
+    {
+      "id": "chunk.et-avec-ceci",
+      "kind": "chunk",
+      "fr": "Et avec ceci ?",
+      "en": "Anything else with that?",
+      "alt": ["Et avec ça ?"],
+      "notes": "In speech you'll often hear « Et avec ça ? ».",
+      "verified": false
+    },
+    {
+      "id": "chunk.sur-place-ou-a-emporter",
+      "kind": "chunk",
+      "fr": "Sur place ou à emporter ?",
+      "en": "For here or to go?",
+      "cloze": { "fr": "Sur place ou à ___ ?", "answer": "emporter" },
+      "verified": false
+    },
+    {
+      "id": "chunk.vous-voulez-autre-chose",
+      "kind": "chunk",
+      "fr": "Vous voulez autre chose ?",
+      "en": "Would you like anything else?",
+      "cloze": { "fr": "Vous voulez autre ___ ?", "answer": "chose" },
+      "verified": false
+    },
+    { "id": "chunk.non-merci", "kind": "chunk", "fr": "Non, merci.", "en": "No, thank you.", "alt": ["Non merci"], "verified": false },
+    { "id": "chunk.tres-bien", "kind": "chunk", "fr": "Très bien.", "en": "Very good.", "alt": ["Très bien"], "verified": false },
+    { "id": "chunk.bien-sur", "kind": "chunk", "fr": "Bien sûr.", "en": "Of course.", "alt": ["Bien sûr"], "verified": false },
+    { "id": "chunk.voila", "kind": "chunk", "fr": "Voilà.", "en": "Here you go. / There you are.", "alt": ["Voilà"], "verified": false }
+  ],
+  "lessons": [
+    {
+      "id": "unit.paris-cafe.step1",
+      "title": "Hear it",
+      "phase": 3,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "First, just listen. You won't catch everything, and that's the point — real cafés move fast. Tap any line for the English."
+        },
+        {
+          "type": "listen",
+          "title": "Morning at the café",
+          "audioId": "dlg.paris-cafe",
+          "lines": [
+            {
+              "speaker": "npc",
+              "name": "Server",
+              "fr": "Bonjour madame ! Vous désirez ?",
+              "frMale": "Bonjour monsieur ! Vous désirez ?",
+              "en": "Hello, ma'am! What would you like?",
+              "messy": "'jour madame ! Vous d'sirez ?"
+            },
+            { "speaker": "me", "fr": "Bonjour ! Je voudrais un café crème, s'il vous plaît.", "en": "Hello! I'd like a coffee with milk, please." },
+            {
+              "speaker": "npc",
+              "name": "Server",
+              "fr": "Un café crème. Et avec ceci ?",
+              "en": "A café crème. Anything with that?",
+              "messy": "Un crème. Et avec ça ?"
+            },
+            { "speaker": "me", "fr": "Un croissant, s'il vous plaît.", "en": "A croissant, please." },
+            { "speaker": "npc", "name": "Server", "fr": "Très bien. Sur place ou à emporter ?", "en": "Very good. For here or to go?" },
+            { "speaker": "me", "fr": "Sur place.", "en": "For here." },
+            {
+              "speaker": "npc",
+              "name": "Server",
+              "fr": "Vous voulez autre chose ?",
+              "en": "Would you like anything else?",
+              "messy": "Vous voulez aut' chose ?",
+              "curveball": true
+            },
+            { "speaker": "me", "fr": "Non, merci. C'est tout.", "en": "No, thank you. That's all." },
+            { "speaker": "me", "fr": "L'addition, s'il vous plaît. Je peux payer par carte ?", "en": "The check, please. Can I pay by card?" },
+            { "speaker": "npc", "name": "Server", "fr": "Bien sûr. Voilà. Bonne journée !", "en": "Of course. Here you go. Have a nice day!", "messy": "Bien sûr. V'là. Bonne journée !" }
+          ]
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "unit.paris-cafe.step2",
+      "title": "Learn the chunks",
+      "phase": 3,
+      "steps": [
+        { "type": "items", "itemIds": ["chunk.vous-desirez", "word.cafe-creme", "chunk.et-avec-ceci"] },
+        { "type": "items", "itemIds": ["chunk.sur-place-ou-a-emporter", "chunk.vous-voulez-autre-chose", "chunk.non-merci"] },
+        { "type": "items", "itemIds": ["chunk.tres-bien", "chunk.bien-sur", "chunk.voila"] },
+        { "type": "culture", "cardId": "card.twin.procope" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "unit.paris-cafe.step3",
+      "title": "Practice",
+      "phase": 3,
+      "steps": [
+        {
+          "type": "practice",
+          "itemIds": [
+            "chunk.vous-desirez",
+            "word.cafe-creme",
+            "chunk.et-avec-ceci",
+            "chunk.sur-place-ou-a-emporter",
+            "chunk.vous-voulez-autre-chose",
+            "chunk.je-voudrais-un-cafe",
+            "chunk.laddition"
+          ]
+        },
+        { "type": "speak", "itemId": "word.cafe-creme" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "unit.paris-cafe.step4",
+      "title": "Hear the messy version",
+      "phase": 3,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "Now the way it really sounds: faster, with bits swallowed. « Un café crème » becomes « un crème », « avec ceci » becomes « avec ça ». You know these lines already — see how much you catch."
+        },
+        {
+          "type": "listen",
+          "title": "Morning at the café — real speed",
+          "audioId": "dlg.paris-cafe.messy",
+          "messy": true,
+          "lines": [
+            { "speaker": "npc", "name": "Server", "fr": "Bonjour madame ! Vous désirez ?", "frMale": "Bonjour monsieur ! Vous désirez ?", "en": "Hello, ma'am! What would you like?", "messy": "'jour madame ! Vous d'sirez ?" },
+            { "speaker": "me", "fr": "Bonjour ! Je voudrais un café crème, s'il vous plaît.", "en": "Hello! I'd like a coffee with milk, please." },
+            { "speaker": "npc", "name": "Server", "fr": "Un café crème. Et avec ceci ?", "en": "A café crème. Anything with that?", "messy": "Un crème. Et avec ça ?" },
+            { "speaker": "me", "fr": "Un croissant, s'il vous plaît.", "en": "A croissant, please." },
+            { "speaker": "npc", "name": "Server", "fr": "Vous voulez autre chose ?", "en": "Would you like anything else?", "messy": "Vous voulez aut' chose ?" },
+            { "speaker": "me", "fr": "Non, merci. C'est tout.", "en": "No, thank you. That's all." },
+            { "speaker": "npc", "name": "Server", "fr": "Bien sûr. Voilà. Bonne journée !", "en": "Of course. Here you go. Have a nice day!", "messy": "Bien sûr. V'là. Bonne journée !" }
+          ]
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "unit.paris-cafe.step5",
+      "title": "Roleplay it",
+      "phase": 3,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "Your turn at the counter. Antoine might surprise you — that's on purpose. Use the rescue phrases whenever you need them."
+        },
+        { "type": "cafe", "scriptId": "cafe.paris-cafe" }
+      ],
+      "verified": false
+    }
+  ]
+}

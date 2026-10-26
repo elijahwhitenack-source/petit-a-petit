@@ -1,0 +1,92 @@
+[
+  {
+    "id": "unit.paris-cafe",
+    "number": 1,
+    "city": "Paris",
+    "skill": "At the café: ordering, paying",
+    "twin": "History of Parisian cafés",
+    "salonId": "salon.la-table",
+    "description": "Order a café crème and a croissant, then pay — the classic first conversation.",
+    "available": true
+  },
+  {
+    "id": "unit.lyon-market",
+    "number": 2,
+    "city": "Lyon",
+    "skill": "At the market: quantities, du / de la / des",
+    "twin": "French cheese and markets",
+    "salonId": "salon.la-table",
+    "description": "Buy cheese by the gram and learn how French says “some”.",
+    "available": true
+  },
+  {
+    "id": "unit.paris-museum",
+    "number": 3,
+    "city": "Paris",
+    "skill": "At the museum: tickets, asking where things are",
+    "twin": "The Louvre and the Petit Palais",
+    "salonId": "salon.l-atelier",
+    "description": "Buy a ticket and find your way to the painting you came for.",
+    "available": false
+  },
+  {
+    "id": "unit.versailles",
+    "number": 4,
+    "city": "Versailles",
+    "skill": "Buying a ticket, visiting, describing places",
+    "twin": "Louis XIV and building Versailles",
+    "salonId": "salon.le-palais",
+    "description": "A day at the palace, and your first stories in the past tense.",
+    "available": false
+  },
+  {
+    "id": "unit.bordeaux-hotel",
+    "number": 5,
+    "city": "Bordeaux",
+    "skill": "At the hotel: checking in, problems, requests",
+    "twin": "Wine and terroir",
+    "salonId": "salon.la-table",
+    "description": "Check in, ask for what you need, and sort out a problem politely.",
+    "available": false
+  },
+  {
+    "id": "unit.marseille",
+    "number": 6,
+    "city": "Marseille",
+    "skill": "Directions and transport",
+    "twin": "The Old Port (Vieux-Port)",
+    "salonId": null,
+    "description": "Ask the way, follow directions, and take the bus to the sea.",
+    "available": false
+  },
+  {
+    "id": "unit.loire",
+    "number": 7,
+    "city": "Loire Valley",
+    "skill": "Planning a day trip, the near future",
+    "twin": "The châteaux, like Chambord",
+    "salonId": "salon.le-palais",
+    "description": "Plan tomorrow's château visit: « On va visiter Chambord ».",
+    "available": false
+  },
+  {
+    "id": "unit.giverny",
+    "number": 8,
+    "city": "Giverny",
+    "skill": "Describing what you see, giving opinions",
+    "twin": "Monet's garden",
+    "salonId": "salon.l-atelier",
+    "description": "Describe the water lilies, and say what you think of them.",
+    "available": false
+  },
+  {
+    "id": "unit.dream",
+    "number": "★",
+    "city": "{dreamDestination}",
+    "skill": "Built toward your dream place",
+    "twin": "Personalized",
+    "salonId": null,
+    "description": "A unit made just for the place you most want to go.",
+    "available": false
+  }
+]

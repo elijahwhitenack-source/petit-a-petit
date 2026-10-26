@@ -1,0 +1,328 @@
+{
+  "id": "phase0",
+  "title": "Sounds and spelling",
+  "phase": 0,
+  "items": [
+    {
+      "id": "sound.u-vs-ou",
+      "kind": "sound",
+      "fr": "u / ou",
+      "en": "« u »: say “ee” with rounded lips. « ou »: the “oo” in “food”.",
+      "pairs": [
+        { "a": { "fr": "tu", "en": "you" }, "b": { "fr": "tout", "en": "all" } },
+        { "a": { "fr": "rue", "en": "street" }, "b": { "fr": "roue", "en": "wheel" } },
+        { "a": { "fr": "dessus", "en": "on top" }, "b": { "fr": "dessous", "en": "underneath" } }
+      ],
+      "verified": false
+    },
+    { "id": "word.tu", "kind": "word", "fr": "tu", "en": "you (to a friend)", "verified": false },
+    { "id": "word.rue", "kind": "word", "fr": "la rue", "en": "the street", "alt": ["rue"], "verified": false },
+    { "id": "word.bus", "kind": "word", "fr": "le bus", "en": "the bus", "alt": ["bus"], "verified": false },
+    { "id": "word.sucre", "kind": "word", "fr": "le sucre", "en": "sugar", "alt": ["sucre"], "verified": false },
+    { "id": "word.tout", "kind": "word", "fr": "tout", "en": "all, everything", "verified": false },
+    { "id": "word.roue", "kind": "word", "fr": "la roue", "en": "the wheel", "alt": ["roue"], "verified": false },
+    { "id": "word.sous", "kind": "word", "fr": "sous", "en": "under", "verified": false },
+    {
+      "id": "word.vous",
+      "kind": "word",
+      "fr": "vous",
+      "en": "you (polite, or more than one person)",
+      "notes": "The final s is silent: « vou ».",
+      "verified": false
+    },
+
+    {
+      "id": "sound.nasals",
+      "kind": "sound",
+      "fr": "an / en · on · in / ain",
+      "en": "Nasal vowels: air goes out through the nose, and the n or m itself is not pronounced.",
+      "pairs": [
+        { "a": { "fr": "vent", "en": "wind" }, "b": { "fr": "vont", "en": "(they) go" } },
+        { "a": { "fr": "vont", "en": "(they) go" }, "b": { "fr": "vin", "en": "wine" } },
+        { "a": { "fr": "vent", "en": "wind" }, "b": { "fr": "vin", "en": "wine" } },
+        { "a": { "fr": "blanc", "en": "white" }, "b": { "fr": "blond", "en": "blond" } }
+      ],
+      "verified": false
+    },
+    { "id": "word.france", "kind": "word", "fr": "la France", "en": "France", "alt": ["France"], "verified": false },
+    { "id": "word.enfant", "kind": "word", "fr": "l'enfant", "en": "the child", "alt": ["enfant"], "verified": false },
+    {
+      "id": "word.temps",
+      "kind": "word",
+      "fr": "le temps",
+      "en": "time; the weather",
+      "alt": ["temps"],
+      "notes": "Both the p and the s are silent.",
+      "verified": false
+    },
+    { "id": "word.bon", "kind": "word", "fr": "bon", "en": "good", "verified": false },
+    { "id": "word.maison", "kind": "word", "fr": "la maison", "en": "the house", "alt": ["maison"], "verified": false },
+    { "id": "word.nom", "kind": "word", "fr": "le nom", "en": "the name", "alt": ["nom"], "verified": false },
+    { "id": "word.vin", "kind": "word", "fr": "le vin", "en": "wine", "alt": ["vin"], "verified": false },
+    { "id": "word.pain", "kind": "word", "fr": "le pain", "en": "bread", "alt": ["pain"], "verified": false },
+    { "id": "word.plein", "kind": "word", "fr": "plein", "en": "full", "verified": false },
+
+    {
+      "id": "sound.r",
+      "kind": "sound",
+      "fr": "r",
+      "en": "The French r is made at the back of the throat, like a soft gargle.",
+      "verified": false
+    },
+    { "id": "word.paris", "kind": "word", "fr": "Paris", "en": "Paris", "notes": "The final s is silent: « Pa-ri ».", "verified": false },
+    { "id": "word.tres", "kind": "word", "fr": "très", "en": "very", "verified": false },
+    { "id": "word.croissant", "kind": "word", "fr": "un croissant", "en": "a croissant", "alt": ["croissant"], "verified": false },
+    { "id": "word.rouge", "kind": "word", "fr": "rouge", "en": "red", "verified": false },
+
+    {
+      "id": "sound.silent-finals",
+      "kind": "sound",
+      "fr": "Silent final letters",
+      "en": "Most final consonants are silent. The ones often pronounced are c, r, f and l — think “CaReFuL”. But -er verbs like parler keep the r silent.",
+      "verified": false
+    },
+    { "id": "word.petit", "kind": "word", "fr": "petit", "en": "small", "notes": "Silent t: « pe-ti ».", "verified": false },
+    { "id": "word.grand", "kind": "word", "fr": "grand", "en": "big, tall", "notes": "Silent d.", "verified": false },
+    { "id": "word.avec", "kind": "word", "fr": "avec", "en": "with", "notes": "C is pronounced (CaReFuL).", "verified": false },
+    { "id": "word.chef", "kind": "word", "fr": "le chef", "en": "the chef; the boss", "alt": ["chef"], "notes": "F is pronounced (CaReFuL).", "verified": false },
+    { "id": "word.sel", "kind": "word", "fr": "le sel", "en": "salt", "alt": ["sel"], "notes": "L is pronounced (CaReFuL).", "verified": false },
+    {
+      "id": "word.parler",
+      "kind": "word",
+      "fr": "parler",
+      "en": "to speak",
+      "notes": "An -er verb, so the final r is silent: « par-lé ».",
+      "cloze": { "fr": "Je voudrais ___ français.", "answer": "parler" },
+      "verified": false
+    },
+
+    {
+      "id": "sound.e-accents",
+      "kind": "sound",
+      "fr": "é · è / ê",
+      "en": "« é » is a closed “ay” with no glide. « è » and « ê » are an open “eh”, as in “bed”.",
+      "verified": false
+    },
+    { "id": "word.cafe", "kind": "word", "fr": "un café", "en": "a coffee; a café", "alt": ["café"], "verified": false },
+    { "id": "word.ete", "kind": "word", "fr": "l'été", "en": "summer", "alt": ["été"], "verified": false },
+    { "id": "word.the", "kind": "word", "fr": "le thé", "en": "tea", "alt": ["thé"], "notes": "The h is silent: « té ».", "verified": false },
+    { "id": "word.mere", "kind": "word", "fr": "la mère", "en": "the mother", "alt": ["mère"], "verified": false },
+    { "id": "word.fete", "kind": "word", "fr": "la fête", "en": "the party, the celebration", "alt": ["fête"], "verified": false },
+
+    {
+      "id": "sound.e-muet",
+      "kind": "sound",
+      "fr": "e muet",
+      "en": "An unaccented e is light, and it's often dropped in everyday speech: samedi sounds like « sam'di ».",
+      "verified": false
+    },
+    { "id": "word.le", "kind": "word", "fr": "le", "en": "the (masculine)", "verified": false },
+    { "id": "word.je", "kind": "word", "fr": "je", "en": "I", "verified": false },
+    { "id": "word.samedi", "kind": "word", "fr": "samedi", "en": "Saturday", "notes": "Often said « sam'di ».", "verified": false },
+
+    {
+      "id": "sound.liaison",
+      "kind": "sound",
+      "fr": "Liaison",
+      "en": "A silent final consonant comes alive when the next word starts with a vowel: les amis sounds like « lé-za-mi ».",
+      "verified": false
+    },
+    { "id": "chunk.les-amis", "kind": "chunk", "fr": "les amis", "en": "the friends", "notes": "Say « lé-za-mi ».", "verified": false },
+    { "id": "chunk.vous-avez", "kind": "chunk", "fr": "vous avez", "en": "you have", "notes": "Say « vou-za-vé ».", "verified": false },
+    { "id": "chunk.un-enfant", "kind": "chunk", "fr": "un enfant", "en": "a child", "notes": "Say « un-nen-fan ».", "verified": false },
+    { "id": "chunk.elle-a", "kind": "chunk", "fr": "elle a", "en": "she has", "notes": "The l runs straight into the a: « è-la ».", "verified": false },
+    { "id": "chunk.il-est", "kind": "chunk", "fr": "il est", "en": "he is; it is", "notes": "The l runs straight into the e: « i-lè ».", "verified": false },
+
+    {
+      "id": "sound.combinations",
+      "kind": "sound",
+      "fr": "ch · gn · ill · oi · qu · ç · h",
+      "en": "ch = “sh”, gn = “ny”, ill = “y”, oi = “wa”, qu = “k”, ç = “s”, and h is silent.",
+      "verified": false
+    },
+    { "id": "word.chocolat", "kind": "word", "fr": "le chocolat", "en": "chocolate", "alt": ["chocolat"], "verified": false },
+    { "id": "word.champagne", "kind": "word", "fr": "le champagne", "en": "champagne", "alt": ["champagne"], "verified": false },
+    { "id": "word.montagne", "kind": "word", "fr": "la montagne", "en": "the mountain", "alt": ["montagne"], "verified": false },
+    { "id": "word.fille", "kind": "word", "fr": "la fille", "en": "the girl; the daughter", "alt": ["fille"], "verified": false },
+    { "id": "word.versailles", "kind": "word", "fr": "Versailles", "en": "Versailles", "notes": "« Ver-saille »: ill sounds like “y”.", "verified": false },
+    { "id": "word.moi", "kind": "word", "fr": "moi", "en": "me", "verified": false },
+    { "id": "word.roi", "kind": "word", "fr": "le roi", "en": "the king", "alt": ["roi"], "verified": false },
+    { "id": "word.qui", "kind": "word", "fr": "qui", "en": "who", "verified": false },
+    { "id": "word.quatre", "kind": "word", "fr": "quatre", "en": "four", "verified": false },
+    { "id": "word.ca", "kind": "word", "fr": "ça", "en": "that, it", "verified": false },
+    { "id": "word.francais", "kind": "word", "fr": "le français", "en": "French (the language)", "alt": ["français"], "verified": false },
+    { "id": "word.hotel", "kind": "word", "fr": "l'hôtel", "en": "the hotel", "alt": ["hôtel"], "verified": false },
+    { "id": "word.homme", "kind": "word", "fr": "l'homme", "en": "the man", "alt": ["homme"], "verified": false },
+
+    {
+      "id": "sound.rhythm",
+      "kind": "sound",
+      "fr": "Rhythm",
+      "en": "French syllables are even, and the stress falls on the last syllable of a phrase. Questions without a question word rise at the end.",
+      "verified": false
+    },
+    {
+      "id": "sentence.vous-avez-du-pain",
+      "kind": "sentence",
+      "fr": "Vous avez du pain ?",
+      "en": "Do you have any bread?",
+      "notes": "Let your voice rise on « pain » to make it a question.",
+      "verified": false
+    }
+  ],
+  "lessons": [
+    {
+      "id": "phase0.lesson1",
+      "title": "« u » and « ou »",
+      "phase": 0,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "French has two “oo”-like sounds, and mixing them up changes the word. For « u », say “ee”, then round your lips as if to whistle, keeping your tongue where it was. « ou » is the “oo” in “food”."
+        },
+        { "type": "item", "itemId": "sound.u-vs-ou" },
+        { "type": "items", "itemIds": ["word.tu", "word.rue", "word.bus", "word.sucre"] },
+        { "type": "items", "itemIds": ["word.tout", "word.roue", "word.sous", "word.vous"] },
+        { "type": "pairs", "itemId": "sound.u-vs-ou" },
+        { "type": "speak", "itemId": "word.rue" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "phase0.lesson2",
+      "title": "Nasal vowels",
+      "phase": 0,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "In « an », « on » and « in », you don't say the n. Instead the vowel goes through your nose. There are three of them, and they make different words: vent, vont, vin."
+        },
+        { "type": "item", "itemId": "sound.nasals" },
+        { "type": "items", "itemIds": ["word.france", "word.enfant", "word.temps"] },
+        { "type": "items", "itemIds": ["word.bon", "word.maison", "word.nom"] },
+        { "type": "items", "itemIds": ["word.vin", "word.pain", "word.plein"] },
+        { "type": "pairs", "itemId": "sound.nasals" },
+        { "type": "speak", "itemId": "word.pain" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "phase0.lesson3",
+      "title": "The French « r »",
+      "phase": 0,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "The French r lives at the back of your throat, close to where you'd make a soft gargle. Don't worry about perfection — being understood is the goal."
+        },
+        { "type": "item", "itemId": "sound.r" },
+        { "type": "items", "itemIds": ["word.paris", "word.tres", "word.croissant", "word.rouge"] },
+        { "type": "practice", "itemIds": ["word.paris", "word.tres", "word.croissant", "word.rouge", "word.rue"] },
+        { "type": "speak", "itemId": "word.croissant" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "phase0.lesson4",
+      "title": "Silent final letters",
+      "phase": 0,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "Most letters at the end of a French word are silent: petit, grand, Paris, vous. The usual exceptions are c, r, f and l — remember “CaReFuL”."
+        },
+        { "type": "item", "itemId": "sound.silent-finals" },
+        { "type": "items", "itemIds": ["word.petit", "word.grand"] },
+        { "type": "items", "itemIds": ["word.avec", "word.chef", "word.sel", "word.parler"] },
+        { "type": "practice", "itemIds": ["word.petit", "word.grand", "word.avec", "word.chef", "word.sel", "word.parler", "word.vous", "word.paris"] },
+        { "type": "speak", "itemId": "word.parler" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "phase0.lesson5",
+      "title": "« é » and « è »",
+      "phase": 0,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "The accent tells you how to say the e. « é » (café) is a short, tight “ay”. « è » and « ê » (mère, fête) open up into “eh”."
+        },
+        { "type": "item", "itemId": "sound.e-accents" },
+        { "type": "items", "itemIds": ["word.cafe", "word.ete", "word.the"] },
+        { "type": "items", "itemIds": ["word.mere", "word.fete"] },
+        { "type": "practice", "itemIds": ["word.cafe", "word.ete", "word.the", "word.mere", "word.fete", "word.tres"] },
+        { "type": "speak", "itemId": "word.cafe" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "phase0.lesson6",
+      "title": "The silent « e »",
+      "phase": 0,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "An e with no accent is light and quick, and in everyday speech it often disappears: samedi becomes « sam'di », je ne sais pas becomes « j'sais pas »."
+        },
+        { "type": "item", "itemId": "sound.e-muet" },
+        { "type": "items", "itemIds": ["word.le", "word.je", "word.samedi"] },
+        { "type": "practice", "itemIds": ["word.le", "word.je", "word.samedi", "word.petit"] },
+        { "type": "speak", "itemId": "word.samedi" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "phase0.lesson7",
+      "title": "Liaison and linking",
+      "phase": 0,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "French flows. When a word ends in a silent consonant and the next starts with a vowel, the consonant wakes up and joins the next word: les amis, vous avez."
+        },
+        { "type": "item", "itemId": "sound.liaison" },
+        { "type": "items", "itemIds": ["chunk.les-amis", "chunk.vous-avez", "chunk.un-enfant"] },
+        { "type": "items", "itemIds": ["chunk.elle-a", "chunk.il-est"] },
+        { "type": "practice", "itemIds": ["chunk.les-amis", "chunk.vous-avez", "chunk.un-enfant", "chunk.elle-a", "chunk.il-est"] },
+        { "type": "speak", "itemId": "chunk.vous-avez" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "phase0.lesson8",
+      "title": "Letter combinations",
+      "phase": 0,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "A few letter teams always sound the same: ch = “sh”, gn = “ny”, ill = “y”, oi = “wa”, qu = “k”, ç = “s”. And h is always silent."
+        },
+        { "type": "item", "itemId": "sound.combinations" },
+        { "type": "items", "itemIds": ["word.chocolat", "word.champagne", "word.montagne"] },
+        { "type": "items", "itemIds": ["word.fille", "word.versailles", "word.moi", "word.roi"] },
+        { "type": "items", "itemIds": ["word.qui", "word.quatre", "word.ca", "word.francais"] },
+        { "type": "items", "itemIds": ["word.hotel", "word.homme"] },
+        { "type": "practice", "itemIds": ["word.chocolat", "word.montagne", "word.fille", "word.roi", "word.quatre", "word.ca", "word.hotel"] },
+        { "type": "speak", "itemId": "word.versailles" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "phase0.lesson9",
+      "title": "Rhythm and rising questions",
+      "phase": 0,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "English stresses certain syllables; French keeps them even and leans on the last one: Pa-RIS, Ver-SAILLES, crois-SANT. To ask a yes-or-no question, just let your voice rise at the end."
+        },
+        { "type": "item", "itemId": "sound.rhythm" },
+        { "type": "practice", "itemIds": ["word.paris", "word.versailles", "word.croissant"] },
+        { "type": "item", "itemId": "sentence.vous-avez-du-pain" },
+        { "type": "speak", "itemId": "sentence.vous-avez-du-pain" }
+      ],
+      "verified": false
+    }
+  ]
+}

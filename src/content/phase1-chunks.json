@@ -1,0 +1,471 @@
+{
+  "id": "phase1",
+  "title": "Survival phrases and the rescue kit",
+  "phase": 1,
+  "items": [
+    {
+      "id": "chunk.bonjour",
+      "kind": "chunk",
+      "fr": "Bonjour !",
+      "en": "Hello! / Good morning!",
+      "alt": ["Bonjour"],
+      "notes": "Use it until early evening. In France every exchange starts with « Bonjour » — skipping it sounds rude.",
+      "cloze": { "fr": "___, madame !", "answer": "Bonjour" },
+      "verified": false
+    },
+    {
+      "id": "chunk.bonsoir",
+      "kind": "chunk",
+      "fr": "Bonsoir !",
+      "en": "Good evening!",
+      "alt": ["Bonsoir"],
+      "notes": "From early evening on.",
+      "cloze": { "fr": "___, monsieur !", "answer": "Bonsoir" },
+      "verified": false
+    },
+    { "id": "chunk.au-revoir", "kind": "chunk", "fr": "Au revoir !", "en": "Goodbye!", "alt": ["Au revoir"], "verified": false },
+    { "id": "chunk.merci", "kind": "chunk", "fr": "Merci !", "en": "Thank you!", "alt": ["Merci"], "verified": false },
+    {
+      "id": "chunk.merci-beaucoup",
+      "kind": "chunk",
+      "fr": "Merci beaucoup !",
+      "en": "Thank you very much!",
+      "alt": ["Merci beaucoup"],
+      "cloze": { "fr": "Merci ___ !", "answer": "beaucoup" },
+      "verified": false
+    },
+    {
+      "id": "chunk.sil-vous-plait",
+      "kind": "chunk",
+      "fr": "S'il vous plaît",
+      "en": "Please",
+      "cloze": { "fr": "Un café, s'il vous ___.", "answer": "plaît" },
+      "verified": false
+    },
+    { "id": "chunk.de-rien", "kind": "chunk", "fr": "De rien", "en": "You're welcome", "verified": false },
+    {
+      "id": "chunk.excusez-moi",
+      "kind": "chunk",
+      "fr": "Excusez-moi",
+      "en": "Excuse me (to get someone's attention)",
+      "verified": false
+    },
+    { "id": "chunk.pardon", "kind": "chunk", "fr": "Pardon", "en": "Sorry / excuse me (bumping into someone)", "verified": false },
+    { "id": "word.oui", "kind": "word", "fr": "oui", "en": "yes", "verified": false },
+    { "id": "word.non", "kind": "word", "fr": "non", "en": "no", "verified": false },
+    {
+      "id": "chunk.bonne-journee",
+      "kind": "chunk",
+      "fr": "Bonne journée !",
+      "en": "Have a nice day!",
+      "alt": ["Bonne journée"],
+      "cloze": { "fr": "Merci, bonne ___ !", "answer": "journée" },
+      "verified": false
+    },
+
+    {
+      "id": "chunk.pardon-question",
+      "kind": "chunk",
+      "fr": "Pardon ?",
+      "en": "Sorry? (I didn't catch that)",
+      "alt": ["Pardon"],
+      "notes": "Let your voice rise — that's what makes it a question.",
+      "verified": false
+    },
+    {
+      "id": "chunk.je-ne-comprends-pas",
+      "kind": "chunk",
+      "fr": "Je ne comprends pas.",
+      "en": "I don't understand.",
+      "alt": ["Je comprends pas"],
+      "cloze": { "fr": "Je ne ___ pas.", "answer": "comprends" },
+      "verified": false
+    },
+    {
+      "id": "chunk.vous-pouvez-repeter",
+      "kind": "chunk",
+      "fr": "Vous pouvez répéter, s'il vous plaît ?",
+      "en": "Can you repeat that, please?",
+      "alt": ["Vous pouvez répéter ?"],
+      "cloze": { "fr": "Vous pouvez ___, s'il vous plaît ?", "answer": "répéter" },
+      "verified": false
+    },
+    {
+      "id": "chunk.plus-lentement",
+      "kind": "chunk",
+      "fr": "Plus lentement, s'il vous plaît.",
+      "en": "More slowly, please.",
+      "alt": ["Plus lentement"],
+      "cloze": { "fr": "Plus ___, s'il vous plaît.", "answer": "lentement" },
+      "verified": false
+    },
+    {
+      "id": "chunk.comment-dit-on",
+      "kind": "chunk",
+      "fr": "Comment dit-on … en français ?",
+      "en": "How do you say … in French?",
+      "alt": ["Comment dit-on en français ?", "Comment on dit en français ?"],
+      "notes": "Put the English word where the dots are.",
+      "verified": false
+    },
+    {
+      "id": "chunk.ca-veut-dire",
+      "kind": "chunk",
+      "fr": "Qu'est-ce que ça veut dire ?",
+      "en": "What does that mean?",
+      "cloze": { "fr": "Qu'est-ce que ça veut ___ ?", "answer": "dire" },
+      "verified": false
+    },
+    {
+      "id": "chunk.vous-parlez-anglais",
+      "kind": "chunk",
+      "fr": "Vous parlez anglais ?",
+      "en": "Do you speak English?",
+      "cloze": { "fr": "Vous ___ anglais ?", "answer": "parlez" },
+      "verified": false
+    },
+    {
+      "id": "chunk.je-suis-desolee",
+      "kind": "chunk",
+      "fr": "Je suis désolée.",
+      "frMale": "Je suis désolé.",
+      "en": "I'm sorry.",
+      "notes": "A woman writes « désolée », a man « désolé » — they sound the same.",
+      "verified": false
+    },
+
+    {
+      "id": "chunk.je-voudrais-un-cafe",
+      "kind": "chunk",
+      "fr": "Je voudrais un café, s'il vous plaît.",
+      "en": "I'd like a coffee, please.",
+      "alt": ["Je voudrais un café"],
+      "notes": "« Je voudrais » is the polite way to order — softer than « je veux » (I want).",
+      "cloze": { "fr": "Je ___ un café, s'il vous plaît.", "answer": "voudrais" },
+      "verified": false
+    },
+    {
+      "id": "chunk.est-ce-que-vous-avez",
+      "kind": "chunk",
+      "fr": "Est-ce que vous avez… ?",
+      "en": "Do you have…?",
+      "alt": ["Est-ce que vous avez ?", "Vous avez ?"],
+      "notes": "« Est-ce que » turns a sentence into a question.",
+      "verified": false
+    },
+    {
+      "id": "chunk.cest-combien",
+      "kind": "chunk",
+      "fr": "C'est combien ?",
+      "en": "How much is it?",
+      "cloze": { "fr": "C'est ___ ?", "answer": "combien" },
+      "verified": false
+    },
+    {
+      "id": "chunk.laddition",
+      "kind": "chunk",
+      "fr": "L'addition, s'il vous plaît.",
+      "en": "The check, please.",
+      "alt": ["L'addition"],
+      "cloze": { "fr": "L'___, s'il vous plaît.", "answer": "addition" },
+      "verified": false
+    },
+    {
+      "id": "chunk.payer-par-carte",
+      "kind": "chunk",
+      "fr": "Je peux payer par carte ?",
+      "en": "Can I pay by card?",
+      "cloze": { "fr": "Je peux payer par ___ ?", "answer": "carte" },
+      "verified": false
+    },
+    {
+      "id": "chunk.cest-tout",
+      "kind": "chunk",
+      "fr": "C'est tout, merci.",
+      "en": "That's all, thank you.",
+      "alt": ["C'est tout"],
+      "cloze": { "fr": "C'est ___, merci.", "answer": "tout" },
+      "verified": false
+    },
+    { "id": "chunk.sur-place", "kind": "chunk", "fr": "Sur place, s'il vous plaît.", "en": "For here, please.", "alt": ["Sur place"], "verified": false },
+    {
+      "id": "chunk.a-emporter",
+      "kind": "chunk",
+      "fr": "À emporter, s'il vous plaît.",
+      "en": "To go, please.",
+      "alt": ["À emporter"],
+      "verified": false
+    },
+    {
+      "id": "chunk.ou-sont-les-toilettes",
+      "kind": "chunk",
+      "fr": "Où sont les toilettes ?",
+      "en": "Where is the restroom?",
+      "notes": "« Toilettes » is always plural in French.",
+      "cloze": { "fr": "Où sont les ___ ?", "answer": "toilettes" },
+      "verified": false
+    },
+
+    {
+      "id": "chunk.je-mappelle",
+      "kind": "chunk",
+      "fr": "Je m'appelle {name}.",
+      "en": "My name is {name}.",
+      "cloze": { "fr": "Je m'___ {name}.", "answer": "appelle" },
+      "verified": false
+    },
+    {
+      "id": "chunk.enchantee",
+      "kind": "chunk",
+      "fr": "Enchantée !",
+      "frMale": "Enchanté !",
+      "en": "Nice to meet you!",
+      "notes": "A woman writes « enchantée », a man « enchanté » — they sound the same.",
+      "verified": false
+    },
+    { "id": "chunk.je-suis-nationalite", "kind": "chunk", "fr": "Je suis {nationality}.", "en": "I'm {nationalityEn}.", "verified": false },
+    {
+      "id": "chunk.je-parle-un-peu",
+      "kind": "chunk",
+      "fr": "Je parle un peu français.",
+      "en": "I speak a little French.",
+      "cloze": { "fr": "Je parle un ___ français.", "answer": "peu" },
+      "verified": false
+    },
+    {
+      "id": "chunk.japprends-le-francais",
+      "kind": "chunk",
+      "fr": "J'apprends le français.",
+      "en": "I'm learning French.",
+      "cloze": { "fr": "J'___ le français.", "answer": "apprends" },
+      "verified": false
+    },
+
+    { "id": "chunk.daccord", "kind": "chunk", "fr": "D'accord.", "en": "Okay.", "alt": ["D'accord"], "verified": false },
+    { "id": "chunk.ah-bon", "kind": "chunk", "fr": "Ah bon ?", "en": "Really?", "alt": ["Ah bon"], "verified": false },
+    {
+      "id": "chunk.cest-genial",
+      "kind": "chunk",
+      "fr": "C'est génial !",
+      "en": "That's great!",
+      "alt": ["C'est génial"],
+      "cloze": { "fr": "C'est ___ !", "answer": "génial" },
+      "verified": false
+    },
+    { "id": "chunk.moi-aussi", "kind": "chunk", "fr": "Moi aussi.", "en": "Me too.", "alt": ["Moi aussi"], "verified": false },
+    { "id": "chunk.super", "kind": "chunk", "fr": "Super !", "en": "Great!", "alt": ["Super"], "verified": false },
+
+    {
+      "id": "word.aujourdhui",
+      "kind": "word",
+      "fr": "aujourd'hui",
+      "en": "today",
+      "cloze": { "fr": "Qu'est-ce qu'on fait ___ ?", "answer": "aujourd'hui" },
+      "verified": false
+    },
+    {
+      "id": "word.le-voyage",
+      "kind": "word",
+      "fr": "le voyage",
+      "en": "the journey, the trip",
+      "alt": ["voyage"],
+      "cloze": { "fr": "Bon ___ !", "answer": "voyage" },
+      "verified": false
+    },
+    {
+      "id": "word.suivant",
+      "kind": "word",
+      "fr": "suivant",
+      "en": "next",
+      "cloze": { "fr": "Le train ___ part à midi.", "answer": "suivant" },
+      "verified": false
+    },
+    {
+      "id": "word.retour",
+      "kind": "word",
+      "fr": "le retour",
+      "en": "the way back, the return",
+      "alt": ["retour"],
+      "cloze": { "fr": "Bon ___ à la maison !", "answer": "retour" },
+      "verified": false
+    },
+    {
+      "id": "word.termine",
+      "kind": "word",
+      "fr": "terminé",
+      "en": "done, finished",
+      "cloze": { "fr": "C'est ___ !", "answer": "terminé" },
+      "verified": false
+    },
+    {
+      "id": "word.ecouter",
+      "kind": "word",
+      "fr": "écouter",
+      "en": "to listen",
+      "cloze": { "fr": "J'aime ___ de la musique.", "answer": "écouter" },
+      "verified": false
+    }
+  ],
+  "lessons": [
+    {
+      "id": "phase1.lesson1",
+      "title": "Hello and thank you",
+      "phase": 1,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "The politeness rule: in France, every exchange — a shop, a café, a bus driver — starts with « Bonjour ». Skipping it sounds rude, even if the rest is perfect."
+        },
+        { "type": "items", "itemIds": ["chunk.bonjour", "chunk.bonsoir", "chunk.au-revoir"] },
+        { "type": "items", "itemIds": ["chunk.merci", "chunk.merci-beaucoup", "chunk.sil-vous-plait", "chunk.de-rien"] },
+        { "type": "items", "itemIds": ["chunk.excusez-moi", "chunk.pardon", "word.oui", "word.non", "chunk.bonne-journee"] },
+        {
+          "type": "listen",
+          "title": "At the bakery",
+          "lines": [
+            { "speaker": "npc", "name": "Baker", "fr": "Bonjour madame !", "frMale": "Bonjour monsieur !", "en": "Hello, ma'am!" },
+            { "speaker": "me", "fr": "Bonjour monsieur ! Une baguette, s'il vous plaît.", "en": "Hello, sir! A baguette, please." },
+            { "speaker": "npc", "name": "Baker", "fr": "Voilà. Bonne journée !", "en": "Here you go. Have a nice day!" },
+            { "speaker": "me", "fr": "Merci, au revoir !", "en": "Thank you, goodbye!" }
+          ]
+        },
+        { "type": "practice", "itemIds": ["chunk.bonjour", "chunk.merci", "chunk.sil-vous-plait", "chunk.au-revoir", "chunk.bonne-journee"] },
+        { "type": "speak", "itemId": "chunk.bonjour" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "phase1.lesson2",
+      "title": "The rescue kit",
+      "phase": 1,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "These phrases are your safety net. When French comes too fast, you don't freeze — you ask. You'll find them in every conversation in the Café."
+        },
+        { "type": "items", "itemIds": ["chunk.pardon-question", "chunk.je-ne-comprends-pas", "chunk.vous-pouvez-repeter", "chunk.plus-lentement"] },
+        { "type": "items", "itemIds": ["chunk.comment-dit-on", "chunk.ca-veut-dire", "chunk.vous-parlez-anglais", "chunk.je-suis-desolee"] },
+        {
+          "type": "listen",
+          "title": "At a café table",
+          "lines": [
+            {
+              "speaker": "npc",
+              "name": "Waiter",
+              "fr": "Vous voulez une table en terrasse ou à l'intérieur ?",
+              "en": "Would you like a table on the terrace or inside?",
+              "simple": "En terrasse ? Dehors ?",
+              "simpleEn": "On the terrace? Outside?"
+            },
+            { "speaker": "me", "fr": "Pardon ? Plus lentement, s'il vous plaît.", "en": "Sorry? More slowly, please." },
+            { "speaker": "npc", "name": "Waiter", "fr": "En terrasse ? Dehors ?", "en": "On the terrace? Outside?" },
+            { "speaker": "me", "fr": "Ah ! Oui, en terrasse, merci.", "en": "Oh! Yes, on the terrace, thank you." }
+          ]
+        },
+        { "type": "practice", "itemIds": ["chunk.pardon-question", "chunk.je-ne-comprends-pas", "chunk.vous-pouvez-repeter", "chunk.plus-lentement", "chunk.ca-veut-dire"] },
+        { "type": "speak", "itemId": "chunk.plus-lentement" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "phase1.lesson3",
+      "title": "Ordering and paying",
+      "phase": 1,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "Three magic words: « Je voudrais… » (I'd like…). Add what you want and « s'il vous plaît », and you can order almost anything."
+        },
+        { "type": "items", "itemIds": ["chunk.je-voudrais-un-cafe", "chunk.est-ce-que-vous-avez", "chunk.cest-combien"] },
+        { "type": "items", "itemIds": ["chunk.sur-place", "chunk.a-emporter", "chunk.cest-tout"] },
+        { "type": "items", "itemIds": ["chunk.laddition", "chunk.payer-par-carte", "chunk.ou-sont-les-toilettes"] },
+        {
+          "type": "listen",
+          "title": "A coffee to go",
+          "lines": [
+            { "speaker": "npc", "name": "Barista", "fr": "Bonjour madame, vous désirez ?", "frMale": "Bonjour monsieur, vous désirez ?", "en": "Hello, ma'am, what would you like?" },
+            { "speaker": "me", "fr": "Bonjour ! Je voudrais un café, s'il vous plaît.", "en": "Hello! I'd like a coffee, please." },
+            { "speaker": "npc", "name": "Barista", "fr": "Sur place ou à emporter ?", "en": "For here or to go?" },
+            { "speaker": "me", "fr": "À emporter, s'il vous plaît. C'est combien ?", "en": "To go, please. How much is it?" },
+            { "speaker": "npc", "name": "Barista", "fr": "Deux euros cinquante.", "en": "Two euros fifty." },
+            { "speaker": "me", "fr": "Je peux payer par carte ?", "en": "Can I pay by card?" },
+            { "speaker": "npc", "name": "Barista", "fr": "Bien sûr !", "en": "Of course!" }
+          ]
+        },
+        { "type": "practice", "itemIds": ["chunk.je-voudrais-un-cafe", "chunk.cest-combien", "chunk.laddition", "chunk.payer-par-carte", "chunk.cest-tout", "chunk.ou-sont-les-toilettes"] },
+        { "type": "speak", "itemId": "chunk.je-voudrais-un-cafe" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "phase1.lesson4",
+      "title": "Introducing yourself",
+      "phase": 1,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "Five short lines and you can introduce yourself. Some words change slightly when a woman says them — like « enchantée » — but they sound the same."
+        },
+        { "type": "items", "itemIds": ["chunk.je-mappelle", "chunk.enchantee", "chunk.je-suis-nationalite"] },
+        { "type": "items", "itemIds": ["chunk.je-parle-un-peu", "chunk.japprends-le-francais"] },
+        {
+          "type": "listen",
+          "title": "Meeting Julien",
+          "lines": [
+            { "speaker": "npc", "name": "Julien", "fr": "Bonjour ! Je m'appelle Julien. Et vous ?", "en": "Hello! My name is Julien. And you?" },
+            { "speaker": "me", "fr": "Je m'appelle {name}. Enchantée !", "frMale": "Je m'appelle {name}. Enchanté !", "en": "My name is {name}. Nice to meet you!" },
+            { "speaker": "npc", "name": "Julien", "fr": "Enchanté ! Vous êtes anglaise ?", "frMale": "Enchanté ! Vous êtes anglais ?", "en": "Nice to meet you! Are you English?" },
+            { "speaker": "me", "fr": "Non, je suis {nationality}. J'apprends le français.", "en": "No, I'm {nationalityEn}. I'm learning French." },
+            { "speaker": "npc", "name": "Julien", "fr": "Bravo ! Vous parlez très bien.", "en": "Well done! You speak very well." }
+          ]
+        },
+        { "type": "practice", "itemIds": ["chunk.je-mappelle", "chunk.enchantee", "chunk.je-suis-nationalite", "chunk.je-parle-un-peu", "chunk.japprends-le-francais"] },
+        { "type": "speak", "itemId": "chunk.je-mappelle" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "phase1.lesson5",
+      "title": "Reactions",
+      "phase": 1,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "Small words keep a conversation alive. When you can't say much yet, reacting well still makes you a great person to talk to."
+        },
+        { "type": "items", "itemIds": ["chunk.daccord", "chunk.ah-bon", "chunk.cest-genial", "chunk.moi-aussi", "chunk.super"] },
+        {
+          "type": "listen",
+          "title": "Plans with Chloé",
+          "lines": [
+            { "speaker": "npc", "name": "Chloé", "fr": "J'adore le fromage !", "en": "I love cheese!" },
+            { "speaker": "me", "fr": "Moi aussi !", "en": "Me too!" },
+            { "speaker": "npc", "name": "Chloé", "fr": "Ce soir, on mange une raclette.", "en": "Tonight we're having raclette." },
+            { "speaker": "me", "fr": "Ah bon ? C'est génial !", "en": "Really? That's great!" },
+            { "speaker": "npc", "name": "Chloé", "fr": "Rendez-vous à vingt heures ?", "en": "Shall we meet at eight?" },
+            { "speaker": "me", "fr": "D'accord. Super !", "en": "Okay. Great!" }
+          ]
+        },
+        { "type": "practice", "itemIds": ["chunk.daccord", "chunk.ah-bon", "chunk.cest-genial", "chunk.moi-aussi", "chunk.super"] },
+        { "type": "speak", "itemId": "chunk.cest-genial" }
+      ],
+      "verified": false
+    },
+    {
+      "id": "phase1.lesson6",
+      "title": "Words around this app",
+      "phase": 1,
+      "steps": [
+        {
+          "type": "intro",
+          "en": "These words also run this app. Once you really know one, its label switches to French — your progress, right there on the screen."
+        },
+        { "type": "items", "itemIds": ["word.aujourdhui", "word.le-voyage", "word.suivant"] },
+        { "type": "items", "itemIds": ["word.retour", "word.termine", "word.ecouter"] },
+        { "type": "practice", "itemIds": ["word.aujourdhui", "word.le-voyage", "word.suivant", "word.retour", "word.termine", "word.ecouter", "word.parler"] },
+        { "type": "speak", "itemId": "word.aujourdhui" }
+      ],
+      "verified": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  { "id": "cando.greet", "level": "A1", "en": "Greet people and say goodbye politely", "linkedTo": "phase1.lesson1" },
+  { "id": "cando.introduce", "level": "A1", "en": "Introduce myself", "linkedTo": "phase1.lesson4" },
+  { "id": "cando.repeat", "level": "A1", "en": "Ask someone to repeat or slow down", "linkedTo": "phase1.lesson2" },
+  { "id": "cando.order", "level": "A1", "en": "Order food and drinks", "linkedTo": "unit.paris-cafe" },
+  { "id": "cando.pay", "level": "A1", "en": "Pay and ask the price", "linkedTo": "phase1.lesson3" },
+  { "id": "cando.where", "level": "A1", "en": "Ask where something is", "linkedTo": "phase1.lesson3" },
+  { "id": "cando.market", "level": "A1", "en": "Buy something at a market", "linkedTo": "unit.lyon-market" },
+  { "id": "cando.numbers", "level": "A1", "en": "Understand numbers and prices", "linkedTo": "unit.lyon-market" },
+  { "id": "cando.weekend", "level": "A2", "en": "Talk about my weekend", "linkedTo": null },
+  { "id": "cando.describe", "level": "A2", "en": "Describe a painting or a place", "linkedTo": "unit.giverny" },
+  { "id": "cando.likes", "level": "A2", "en": "Say what I like and why", "linkedTo": null },
+  { "id": "cando.directions", "level": "A2", "en": "Ask for and follow simple directions", "linkedTo": "unit.marseille" },
+  { "id": "cando.hotel", "level": "A2", "en": "Check into a hotel", "linkedTo": "unit.bordeaux-hotel" },
+  { "id": "cando.plans", "level": "A2", "en": "Make plans with someone", "linkedTo": "unit.loire" },
+  { "id": "cando.from", "level": "A2", "en": "Have a short chat about where I'm from", "linkedTo": null },
+  { "id": "cando.slow-conversation", "level": "A2", "en": "Understand the main points of a slow conversation", "linkedTo": null }
+]

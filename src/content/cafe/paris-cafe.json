@@ -1,0 +1,111 @@
+{
+  "id": "cafe.paris-cafe",
+  "character": { "name": "Antoine", "role": "Waiter", "place": "Café · Paris", "monogram": "A" },
+  "unitId": "unit.paris-cafe",
+  "unlockedFromStart": true,
+  "difficulty": "gentle",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "npc": {
+        "fr": "Bonjour madame ! Vous désirez ?",
+        "frMale": "Bonjour monsieur ! Vous désirez ?",
+        "en": "Hello, ma'am! What would you like?",
+        "simple": "Bonjour ! Un café ? Un thé ?",
+        "simpleEn": "Hello! A coffee? A tea?"
+      },
+      "replies": [
+        { "fr": "Bonjour ! Je voudrais un café crème, s'il vous plaît.", "en": "Hello! I'd like a coffee with milk, please.", "next": "n2" },
+        { "fr": "Bonjour ! Un thé, s'il vous plaît.", "en": "Hello! A tea, please.", "next": "n2t" }
+      ]
+    },
+    "n2": {
+      "npc": {
+        "fr": "Un café crème. Et avec ceci ?",
+        "en": "A café crème. Anything with that?",
+        "simple": "Et avec le café ? Un croissant ?",
+        "simpleEn": "And with the coffee? A croissant?"
+      },
+      "replies": [
+        { "fr": "Un croissant, s'il vous plaît.", "en": "A croissant, please.", "next": "n3" },
+        { "fr": "Non, merci. C'est tout.", "en": "No, thank you. That's all.", "next": "n4" }
+      ]
+    },
+    "n2t": {
+      "npc": {
+        "fr": "Un thé. Et avec ceci ?",
+        "en": "A tea. Anything with that?",
+        "simple": "Et avec le thé ? Un croissant ?",
+        "simpleEn": "And with the tea? A croissant?"
+      },
+      "replies": [
+        { "fr": "Un croissant, s'il vous plaît.", "en": "A croissant, please.", "next": "n3" },
+        { "fr": "Non, merci. C'est tout.", "en": "No, thank you. That's all.", "next": "n4" }
+      ]
+    },
+    "n3": {
+      "npc": {
+        "fr": "Ah, désolé, il n'y a plus de croissants. Un pain au chocolat, peut-être ?",
+        "en": "Ah, sorry, we're out of croissants. A pain au chocolat, maybe?",
+        "simple": "Pas de croissant, désolé ! Un pain au chocolat ?",
+        "simpleEn": "No croissant, sorry! A pain au chocolat?",
+        "curveball": true
+      },
+      "replies": [
+        { "fr": "D'accord, un pain au chocolat.", "en": "Okay, a pain au chocolat.", "next": "n4" },
+        { "fr": "Non, merci. C'est tout.", "en": "No, thank you. That's all.", "next": "n4" }
+      ]
+    },
+    "n4": {
+      "npc": {
+        "fr": "Très bien. Sur place ou à emporter ?",
+        "en": "Very good. For here or to go?",
+        "simple": "Ici, ou à emporter ?",
+        "simpleEn": "Here, or to take away?"
+      },
+      "replies": [
+        { "fr": "Sur place, s'il vous plaît.", "en": "For here, please.", "next": "n5" },
+        { "fr": "À emporter, s'il vous plaît.", "en": "To go, please.", "next": "n5e" }
+      ]
+    },
+    "n5": {
+      "npc": {
+        "fr": "Voilà ! Bon appétit.",
+        "en": "Here you go! Enjoy.",
+        "simple": "Voilà !",
+        "simpleEn": "Here you go!"
+      },
+      "replies": [
+        { "fr": "L'addition, s'il vous plaît. Je peux payer par carte ?", "en": "The check, please. Can I pay by card?", "next": "n6" }
+      ]
+    },
+    "n5e": {
+      "npc": {
+        "fr": "Voilà ! Ça fait cinq euros vingt.",
+        "en": "Here you go! That's five euros twenty.",
+        "simple": "Cinq euros vingt, s'il vous plaît.",
+        "simpleEn": "Five euros twenty, please."
+      },
+      "replies": [{ "fr": "Je peux payer par carte ?", "en": "Can I pay by card?", "next": "n6" }]
+    },
+    "n6": {
+      "npc": {
+        "fr": "Bien sûr. Voilà. Bonne journée !",
+        "en": "Of course. Here you go. Have a nice day!",
+        "simple": "Oui, la carte, c'est bon. Bonne journée !",
+        "simpleEn": "Yes, card is fine. Have a nice day!"
+      },
+      "replies": [{ "fr": "Merci, au revoir !", "en": "Thank you, goodbye!", "next": "end" }]
+    },
+    "end": {
+      "npc": { "fr": "Au revoir, madame !", "frMale": "Au revoir, monsieur !", "en": "Goodbye, ma'am!" },
+      "replies": []
+    }
+  },
+  "curveballs": ["n3"],
+  "corrections": [
+    { "tip": "Adding « monsieur » or « madame » after « Bonjour » sounds extra warm and polite.", "fr": "Bonjour, monsieur !" },
+    { "when": "n2", "tip": "Parisians often order « un crème » instead of « un café crème ».", "fr": "Un crème, s'il vous plaît." }
+  ],
+  "verified": false
+}

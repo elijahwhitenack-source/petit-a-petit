@@ -1,0 +1,99 @@
+{
+  "id": "cafe.lyon-fromagerie",
+  "character": { "name": "Madame Renard", "role": "Cheese seller", "place": "Cheese shop · Lyon", "monogram": "R" },
+  "unitId": "unit.lyon-market",
+  "difficulty": "steady",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "npc": {
+        "fr": "Bonjour ! Qu'est-ce que je vous sers aujourd'hui ?",
+        "en": "Hello! What can I get you today?",
+        "simple": "Bonjour ! Vous voulez quel fromage ?",
+        "simpleEn": "Hello! Which cheese would you like?"
+      },
+      "replies": [
+        { "fr": "Bonjour ! Je voudrais du comté, s'il vous plaît.", "en": "Hello! I'd like some Comté, please.", "next": "n2" },
+        { "fr": "Bonjour ! Vous avez du brie ?", "en": "Hello! Do you have any Brie?", "next": "n1b" }
+      ]
+    },
+    "n1b": {
+      "npc": {
+        "fr": "Ah non, désolée, plus de brie aujourd'hui ! Mais j'ai un très bon comté.",
+        "en": "Oh no, sorry, no more Brie today! But I have a very good Comté.",
+        "simple": "Pas de brie aujourd'hui. Du comté ?",
+        "simpleEn": "No Brie today. Some Comté?"
+      },
+      "replies": [{ "fr": "D'accord, du comté, s'il vous plaît.", "en": "Okay, some Comté, please.", "next": "n2" }]
+    },
+    "n2": {
+      "npc": {
+        "fr": "Bien sûr. Vous en voulez combien de grammes ? Il est affiné dix-huit mois.",
+        "en": "Of course. How many grams would you like? It's aged eighteen months.",
+        "simple": "Pas de souci ! Combien de grammes ? Deux cents ? Trois cents ?",
+        "simpleEn": "No problem! How many grams? Two hundred? Three hundred?",
+        "curveball": true
+      },
+      "replies": [
+        { "fr": "Deux cents grammes, s'il vous plaît.", "en": "Two hundred grams, please.", "next": "n3" },
+        { "fr": "Trois cents grammes, s'il vous plaît.", "en": "Three hundred grams, please.", "next": "n3" }
+      ]
+    },
+    "n3": {
+      "npc": {
+        "fr": "Voilà ! Et avec ceci ?",
+        "en": "Here you go! Anything else?",
+        "simple": "Et avec ça ? Autre chose ?",
+        "simpleEn": "Anything else? Something else?"
+      },
+      "replies": [
+        { "fr": "Du beurre, s'il vous plaît.", "en": "Some butter, please.", "next": "n4" },
+        { "fr": "C'est tout, merci. C'est combien ?", "en": "That's all, thank you. How much is it?", "next": "n5" }
+      ]
+    },
+    "n4": {
+      "npc": {
+        "fr": "Du beurre doux ou demi-sel ?",
+        "en": "Unsalted or lightly salted butter?",
+        "simple": "Avec du sel, ou sans sel ?",
+        "simpleEn": "With salt, or without salt?",
+        "curveball": true
+      },
+      "replies": [
+        { "fr": "Demi-sel, s'il vous plaît.", "en": "Lightly salted, please.", "next": "n5" },
+        { "fr": "Doux, s'il vous plaît.", "en": "Unsalted, please.", "next": "n5" }
+      ]
+    },
+    "n5": {
+      "npc": {
+        "fr": "Alors, ça fait neuf euros quarante.",
+        "en": "So, that comes to nine euros forty.",
+        "simple": "Neuf euros quarante, s'il vous plaît.",
+        "simpleEn": "Nine euros forty, please."
+      },
+      "replies": [
+        { "fr": "Je peux payer par carte ?", "en": "Can I pay by card?", "next": "n6" },
+        { "fr": "Voilà. Merci, bonne journée !", "en": "Here you go. Thank you, have a nice day!", "next": "end" }
+      ]
+    },
+    "n6": {
+      "npc": {
+        "fr": "Bien sûr ! Voilà, merci à vous.",
+        "en": "Of course! There you go, thank you.",
+        "simple": "Oui ! Merci !",
+        "simpleEn": "Yes! Thank you!"
+      },
+      "replies": [{ "fr": "Merci, bonne journée !", "en": "Thank you, have a nice day!", "next": "end" }]
+    },
+    "end": {
+      "npc": { "fr": "Bonne journée ! À samedi prochain !", "en": "Have a nice day! See you next Saturday!" },
+      "replies": []
+    }
+  },
+  "curveballs": ["n2", "n4"],
+  "corrections": [
+    { "tip": "« Je voudrais du… » is the perfect way to ask for some of something: du comté, de la crème, des œufs.", "fr": "Je voudrais de la crème, s'il vous plaît." },
+    { "when": "n4", "tip": "« Doux » means unsalted, « demi-sel » lightly salted — Brittany is famous for salted butter.", "fr": "Du beurre demi-sel, s'il vous plaît." }
+  ],
+  "verified": false
+}

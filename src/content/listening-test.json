@@ -1,0 +1,25 @@
+{
+  "id": "listening.lea-saturday",
+  "title": "Léa's Saturday",
+  "speaker": "Léa",
+  "audioSource": "Browser text-to-speech (replace with a native-speaker recording when available)",
+  "lines": [
+    { "fr": "Bonjour ! Je m'appelle Léa et j'habite à Lyon.", "en": "Hello! My name is Léa and I live in Lyon." },
+    { "fr": "Le samedi matin, je vais au marché avec mon frère.", "en": "On Saturday mornings, I go to the market with my brother." },
+    { "fr": "On achète du pain, des tomates et un peu de fromage.", "en": "We buy bread, tomatoes and a little cheese." },
+    { "fr": "Mon frère adore le comté, mais moi, je préfère le chèvre.", "en": "My brother loves Comté, but I prefer goat cheese." },
+    { "fr": "Après le marché, on prend un café en terrasse, près de la rivière.", "en": "After the market, we have a coffee on a terrace, near the river." },
+    { "fr": "L'après-midi, je visite souvent un musée.", "en": "In the afternoon, I often visit a museum." },
+    { "fr": "J'aime beaucoup la peinture, surtout Monet.", "en": "I really like painting, especially Monet." },
+    { "fr": "Le soir, je cuisine pour mes amis.", "en": "In the evening, I cook for my friends." },
+    { "fr": "C'est ma journée préférée !", "en": "It's my favorite day!" }
+  ],
+  "questions": [
+    { "q": "Where does Léa live?", "options": ["Paris", "Lyon", "Marseille", "Bordeaux"], "answer": 1 },
+    { "q": "Who goes to the market with her?", "options": ["Her mother", "Her brother", "Her friends", "Nobody — she goes alone"], "answer": 1 },
+    { "q": "Which cheese does Léa prefer?", "options": ["Comté", "Brie", "Goat cheese", "Camembert"], "answer": 2 },
+    { "q": "What does she often do in the afternoon?", "options": ["Visits a museum", "Goes shopping", "Works", "Takes a nap"], "answer": 0 },
+    { "q": "What does she do in the evening?", "options": ["Goes to the cinema", "Cooks for her friends", "Reads a book", "Goes back to the café"], "answer": 1 }
+  ],
+  "verified": false
+}
