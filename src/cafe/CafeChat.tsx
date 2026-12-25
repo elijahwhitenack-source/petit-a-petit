@@ -15,7 +15,18 @@ import styles from './CafeChat.module.css';
 // Scripted, branching conversation (spec §10.4). Corrections wait for the end; rescue phrases
 // are always one tap away.
 
-type Bubble = { who: 'npc' | 'me'; fr: string; en: string; forceEnglish?: boolean; nodeId?: string };
+/**
+ * `nodeId` is the script node an NPC bubble belongs to. A simpler rephrasing of a line keeps
+ * its node's id (with `rephrased` set), so a rescue after it still knows which line to act on.
+ */
+type Bubble = {
+  who: 'npc' | 'me';
+  fr: string;
+  en: string;
+  forceEnglish?: boolean;
+  nodeId?: string;
+  rephrased?: boolean;
+};
 
 export interface CafeResult {
   rescuesUsed: number;
@@ -77,44 +88,67 @@ export function CafeChat({ script, onDone }: { script: CafeScript; onDone: (r: C
     if (busy) return;
     const r = node.replies[index];
     setBusy(true);
-    setHeard(null);
-    const fr = p.fr(r);
-    setBubbles((b) => [...b, { who: 'me', fr, en: p.text(r.en) }]);
-    setUsed((u) => [...u, { fr, en: p.text(r.en) }]);
-    setNodeId(r.next);
-    setVisited((v) => [...v, r.next]);
-    await new Promise((res) => setTimeout(res, 500));
-    await npcSays(r.next);
-    setBusy(false);
+    try {
+      setHeard(null);
+      const fr = p.fr(r);
+      setBubbles((b) => [...b, { who: 'me', fr, en: p.text(r.en) }]);
+      setUsed((u) => [...u, { fr, en: p.text(r.en) }]);
+      setNodeId(r.next);
+      setVisited((v) => [...v, r.next]);
+      await new Promise((res) => setTimeout(res, 500));
+      await npcSays(r.next);
+    } finally {
+      setBusy(false);
+    }
   };
 
   const rescue = async (key: (typeof RESCUES)[number]['key']) => {
-    if (busy || !lastNpc) return;
+    if (busy || !lastNpc?.nodeId) return;
     const def = RESCUES.find((r) => r.key === key)!;
     setRescues((n) => n + 1);
     if (key === 'how') return setLookup(true);
     setBusy(true);
-    const said = 'say' in def ? def.say : def.fr;
-    setBubbles((b) => [...b, { who: 'me', fr: said, en: def.en }]);
-    const npc = script.nodes[lastNpc.nodeId!].npc;
-    await new Promise((res) => setTimeout(res, 400));
-    if (key === 'pardon') {
-      await play(lastNpc.fr, { audioId: npc.audioId });
-    } else if (key === 'slower') {
-      if (npc.simple) {
-        setBubbles((b) => [...b, { who: 'npc', fr: p.text(npc.simple!), en: p.text(npc.simpleEn ?? npc.en) }]);
-        await play(p.text(npc.simple), { pace: 'slow' });
+    try {
+      const said = 'say' in def ? def.say : def.fr;
+      setBubbles((b) => [...b, { who: 'me', fr: said, en: def.en }]);
+      const lineId = lastNpc.nodeId;
+      const npc = script.nodes[lineId].npc;
+      // A recording exists only for the original line, not for a simpler rephrasing.
+      const audioId = lastNpc.rephrased ? undefined : npc.audioId;
+      await new Promise((res) => setTimeout(res, 400));
+      if (key === 'pardon') {
+        await play(lastNpc.fr, { audioId });
+      } else if (key === 'slower') {
+        if (npc.simple) {
+          setBubbles((b) => [
+            ...b,
+            { who: 'npc', fr: p.text(npc.simple!), en: p.text(npc.simpleEn ?? npc.en), nodeId: lineId, rephrased: true },
+          ]);
+          await play(p.text(npc.simple), { pace: 'slow' });
+        } else {
+          await play(lastNpc.fr, { audioId, pace: 'slow' });
+        }
       } else {
-        await play(lastNpc.fr, { audioId: npc.audioId, pace: 'slow' });
+        // "Je ne comprends pas": show the English for that line, and rephrase more simply.
+        setBubbles((b) => b.map((x) => (x === lastNpc ? { ...x, forceEnglish: true } : x)));
+        const simple = npc.simple ?? lastNpc.fr;
+        setBubbles((b) => [
+          ...b,
+          {
+            who: 'npc',
+            fr: p.text(simple),
+            en: p.text(npc.simpleEn ?? npc.en),
+            forceEnglish: true,
+            nodeId: lineId,
+            rephrased: true,
+          },
+        ]);
+        await play(p.text(simple), { pace: 'slow' });
       }
-    } else {
-      // "Je ne comprends pas": show the English for that line, and rephrase more simply.
-      setBubbles((b) => b.map((x) => (x === lastNpc ? { ...x, forceEnglish: true } : x)));
-      const simple = npc.simple ?? lastNpc.fr;
-      setBubbles((b) => [...b, { who: 'npc', fr: p.text(simple), en: p.text(npc.simpleEn ?? npc.en), forceEnglish: true }]);
-      await play(p.text(simple), { pace: 'slow' });
+    } finally {
+      // Never leave the replies locked, whatever happened above.
+      setBusy(false);
     }
-    setBusy(false);
   };
 
   // Say a reply out loud: where speech recognition exists, the closest reply is sent.
