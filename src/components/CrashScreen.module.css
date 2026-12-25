@@ -1,0 +1,4 @@
+/* No tab bar on the crash screen, so it doesn't need the tab bar's bottom padding. */
+.page {
+  padding-bottom: calc(var(--pad-page) + env(safe-area-inset-bottom));
+}
